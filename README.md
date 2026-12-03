@@ -1,10 +1,12 @@
-# Doruva Linkchecker
+<p align="center"><a href="https://doruva.com/en/products/wordpress-plugins/doruva-linkchecker/"><img src=".github/assets/social-preview.png" alt="Doruva Linkchecker" width="100%"></a></p>
 
-See how your content is connected on one interactive map, find orphan pages, get link suggestions and fix broken links in bulk.
+<h1 align="center"><img src=".github/assets/icon.svg" alt="" width="40" height="40" align="top"> Doruva Linkchecker</h1>
 
-**Version:** 1.0.3 · **Requires WordPress:** 6.4+ · **Tested up to:** 7.1 · **Requires PHP:** 7.4+ · **License:** GPLv2 or later
+<p align="center">See how your content is connected on one interactive map, find orphan pages, get link suggestions and fix broken links in bulk.</p>
 
-Made by [Doruva](https://doruva.com). Product page: https://doruva.com/en/products/wordpress-plugins/doruva-linkchecker/
+<p align="center"><a href="https://github.com/doruva/doruva-linkchecker/releases/latest"><img alt="version 1.0.3" src="https://img.shields.io/badge/version-1.0.3-0e7a57?style=flat-square"></a> <img alt="WordPress 6.4+" src="https://img.shields.io/badge/WordPress-6.4%2B-21759b?style=flat-square"> <img alt="tested up to 7.1" src="https://img.shields.io/badge/tested_up_to-7.1-21759b?style=flat-square"> <img alt="PHP 7.4+" src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square"> <a href="LICENSE"><img alt="license GPLv2+" src="https://img.shields.io/badge/license-GPLv2%2B-0b0f14?style=flat-square"></a></p>
+
+<p align="center"><a href="https://github.com/doruva/doruva-linkchecker/releases/latest"><b>Download the latest release</b></a> · <a href="https://doruva.com/en/products/wordpress-plugins/doruva-linkchecker/">Product page</a> · Made by <a href="https://doruva.com">Doruva</a></p>
 
 ## Description
 
@@ -101,13 +103,31 @@ Its tables and settings are removed, unless you enabled "Keep data when the plug
 
 ## Screenshots
 
-1. Overview with link health score, status distribution and orphans to fix.
-2. Interactive link map (dark canvas) with neighbour highlighting and the side panel.
-3. Content table with inbound/outbound counts and status badges.
-4. Link suggestions with highlighted sentences and one-click insert.
-5. Broken links with fix suggestions and bulk actions.
-6. Reports: anchor texts, external domains, redirected links.
-7. Block editor sidebar.
+**Overview with link health score, status distribution and orphans to fix.**
+
+<img src=".github/assets/screenshots/screenshot-1.png" alt="Overview with link health score, status distribution and orphans to fix." width="100%">
+
+**Interactive link map (dark canvas) with neighbour highlighting and the side panel.**
+
+<img src=".github/assets/screenshots/screenshot-2.png" alt="Interactive link map (dark canvas) with neighbour highlighting and the side panel." width="100%">
+
+**Content table with inbound/outbound counts and status badges.**
+
+<img src=".github/assets/screenshots/screenshot-3.png" alt="Content table with inbound/outbound counts and status badges." width="100%">
+
+**Link suggestions with highlighted sentences and one-click insert.**
+
+<img src=".github/assets/screenshots/screenshot-4.png" alt="Link suggestions with highlighted sentences and one-click insert." width="100%">
+
+**Broken links with fix suggestions and bulk actions.**
+
+<img src=".github/assets/screenshots/screenshot-5.png" alt="Broken links with fix suggestions and bulk actions." width="100%">
+
+**Reports: anchor texts, external domains, redirected links.**
+
+<img src=".github/assets/screenshots/screenshot-6.png" alt="Reports: anchor texts, external domains, redirected links." width="100%">
+
+**Block editor sidebar.**
 
 ## Changelog
 
@@ -141,9 +161,9 @@ First release.
 
 ## Installation from this repository
 
-1. Download the repository as a ZIP (Code → Download ZIP) or clone it into `wp-content/plugins/doruva-linkchecker`.
-2. Make sure the folder is named `doruva-linkchecker`.
-3. Activate the plugin under Plugins in your WordPress admin.
+The easiest way is the ready-to-install ZIP on the [latest release](https://github.com/doruva/doruva-linkchecker/releases/latest) page: upload it under **Plugins → Add New → Upload Plugin** and activate it.
+
+To use the source instead, clone the repository into `wp-content/plugins/doruva-linkchecker` (the folder must be named `doruva-linkchecker`) and activate the plugin.
 
 ## License
 
