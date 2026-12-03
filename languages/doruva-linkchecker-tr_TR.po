@@ -1,0 +1,1848 @@
+# Copyright (C) 2026 Doruva
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Doruva Linkchecker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doruva-linkchecker\n"
+"Last-Translator: Doruva\n"
+"Language-Team: Turkish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-17T04:33:56+00:00\n"
+"PO-Revision-Date: 2026-11-17 06:00+0300\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: doruva-linkchecker\n"
+
+#. Plugin Name of the plugin
+#: doruva-linkchecker.php
+#: includes/class-admin.php:80
+#: includes/class-admin.php:269
+msgid "Doruva Linkchecker"
+msgstr "Doruva Linkchecker"
+
+#. Plugin URI of the plugin
+#: doruva-linkchecker.php
+msgid "https://doruva.com/en/products/wordpress-plugins/doruva-linkchecker/"
+msgstr "https://doruva.com/urunler/wordpress-eklentileri/doruva-linkchecker/"
+
+#. Description of the plugin
+#: doruva-linkchecker.php
+msgid "Internal linking health, an interactive link map of all your content, orphan page detection, link suggestions and a broken link checker."
+msgstr "İç link sağlığı, tüm içeriğinizin etkileşimli link haritası, yetim sayfa tespiti, link önerileri ve kırık link denetleyicisi."
+
+#. Author of the plugin
+#: doruva-linkchecker.php
+msgid "Doruva"
+msgstr "Doruva"
+
+#. Author URI of the plugin
+#: doruva-linkchecker.php
+msgid "https://doruva.com"
+msgstr "https://doruva.com"
+
+#: includes/class-admin.php:54
+msgid "Overview"
+msgstr "Genel Bakış"
+
+#: includes/class-admin.php:54
+msgid "Link health overview"
+msgstr "Link sağlığına genel bakış"
+
+#: includes/class-admin.php:55
+msgid "Link Map"
+msgstr "Link Haritası"
+
+#: includes/class-admin.php:55
+msgid "Link map"
+msgstr "Link haritası"
+
+#: includes/class-admin.php:56
+#: assets/js/content.js:104
+msgid "Content"
+msgstr "İçerik"
+
+#: includes/class-admin.php:56
+msgid "Internal linking by content"
+msgstr "İçeriğe göre iç linkleme"
+
+#: includes/class-admin.php:57
+msgid "Broken Links"
+msgstr "Kırık Linkler"
+
+#: includes/class-admin.php:57
+#: includes/class-admin.php:524
+#: assets/js/map.js:923
+#: assets/js/overview.js:43
+#: assets/js/overview.js:186
+msgid "Broken links"
+msgstr "Kırık linkler"
+
+#: includes/class-admin.php:58
+#: assets/js/content.js:61
+#: assets/js/map.js:867
+msgid "Suggestions"
+msgstr "Öneriler"
+
+#: includes/class-admin.php:58
+msgid "Link suggestions"
+msgstr "Link önerileri"
+
+#: includes/class-admin.php:59
+msgid "Reports"
+msgstr "Raporlar"
+
+#: includes/class-admin.php:60
+#: includes/class-admin.php:105
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-admin.php:81
+#: assets/js/editor-sidebar.js:285
+#: assets/js/editor-sidebar.js:286
+msgid "Linkchecker"
+msgstr "Linkchecker"
+
+#: includes/class-admin.php:256
+msgid "You do not have permission to access this page."
+msgstr "Bu sayfaya erişim izniniz yok."
+
+#: includes/class-admin.php:275
+msgid "Linkchecker sections"
+msgstr "Linkchecker bölümleri"
+
+#: includes/class-admin.php:286
+#: assets/js/admin.js:487
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+#: includes/class-admin.php:287
+msgid "This screen requires JavaScript."
+msgstr "Bu ekran JavaScript gerektirir."
+
+#: includes/class-admin.php:308
+msgid "What to scan"
+msgstr "Neler taranacak"
+
+#: includes/class-admin.php:309
+msgid "Choose which content is part of the link index and the link map. Changes start a fresh scan in the background."
+msgstr "Link dizinine ve link haritasına hangi içeriklerin dahil edileceğini seçin. Değişiklikler arka planda yeni bir tarama başlatır."
+
+#: includes/class-admin.php:311
+msgid "Post types"
+msgstr "İçerik türleri"
+
+#: includes/class-admin.php:319
+msgid "Post statuses"
+msgstr "Yazı durumları"
+
+#: includes/class-admin.php:321
+msgid "Published"
+msgstr "Yayımlanmış"
+
+#: includes/class-admin.php:322
+msgid "Private"
+msgstr "Özel"
+
+#: includes/class-admin.php:326
+msgid "Scan navigation menus"
+msgstr "Navigasyon menülerini tara"
+
+#: includes/class-admin.php:326
+msgid "Menu links are checked for errors. They do not count as inbound content links."
+msgstr "Menü linkleri hatalara karşı kontrol edilir. İçerikten gelen link olarak sayılmazlar."
+
+#: includes/class-admin.php:327
+msgid "Scan widgets and block template parts"
+msgstr "Widget'ları ve blok şablon parçalarını tara"
+
+#: includes/class-admin.php:327
+msgid "Includes block, text and HTML widgets plus header/footer template parts."
+msgstr "Blok, metin ve HTML widget'larının yanı sıra üst bilgi/alt bilgi şablon parçalarını da kapsar."
+
+#: includes/class-admin.php:328
+msgid "Scan custom fields"
+msgstr "Özel alanları tara"
+
+#: includes/class-admin.php:328
+msgid "Scans the meta keys below and, when ACF is active, text, textarea, WYSIWYG and URL fields."
+msgstr "Aşağıdaki meta anahtarlarını ve ACF etkinse metin, metin alanı, WYSIWYG ve URL alanlarını tarar."
+
+#: includes/class-admin.php:329
+msgid "Custom field keys"
+msgstr "Özel alan anahtarları"
+
+#: includes/class-admin.php:329
+msgid "Comma separated, e.g. intro_text, sidebar_html"
+msgstr "Virgülle ayırın, ör. intro_text, sidebar_html"
+
+#: includes/class-admin.php:334
+msgid "Link checking"
+msgstr "Link kontrolü"
+
+#: includes/class-admin.php:335
+msgid "Internal links are verified against your own content. External checking sends HEAD/GET requests to the linked websites, so it is off until you enable it."
+msgstr "İç linkler kendi içeriğinize göre doğrulanır. Harici kontrol, link verilen sitelere HEAD/GET istekleri gönderir; bu yüzden siz açana kadar kapalıdır."
+
+#: includes/class-admin.php:337
+msgid "Check external links"
+msgstr "Harici linkleri kontrol et"
+
+#: includes/class-admin.php:337
+msgid "Opt-in: your server will request each external URL with the user agent \"DoruvaLinkchecker\"."
+msgstr "İsteğe bağlı: sunucunuz her harici URL'ye \"DoruvaLinkchecker\" kullanıcı aracısıyla istek gönderir."
+
+#: includes/class-admin.php:338
+msgid "Re-check healthy links every (hours)"
+msgstr "Sağlıklı linkleri yeniden kontrol sıklığı (saat)"
+
+#: includes/class-admin.php:339
+msgid "Re-check broken links every (hours)"
+msgstr "Kırık linkleri yeniden kontrol sıklığı (saat)"
+
+#: includes/class-admin.php:340
+msgid "Request timeout (seconds)"
+msgstr "İstek zaman aşımı (saniye)"
+
+#: includes/class-admin.php:341
+msgid "Parallel requests"
+msgstr "Paralel istek sayısı"
+
+#: includes/class-admin.php:342
+msgid "Minimum delay per host (seconds)"
+msgstr "Aynı sunucu için en az bekleme (saniye)"
+
+#: includes/class-admin.php:347
+msgid "Exclusions and domains"
+msgstr "Hariç tutulanlar ve alan adları"
+
+#: includes/class-admin.php:349
+msgid "Excluded URL patterns"
+msgstr "Hariç tutulan URL kalıpları"
+
+#: includes/class-admin.php:349
+msgid "One per line. Use * as a wildcard, e.g. *example.com/private/*"
+msgstr "Her satıra bir tane. Joker karakter olarak * kullanın, ör. *ornek.com/ozel/*"
+
+#: includes/class-admin.php:350
+msgid "Excluded content IDs"
+msgstr "Hariç tutulan içerik ID'leri"
+
+#: includes/class-admin.php:350
+msgid "Comma separated post IDs that are left out of the index and the map."
+msgstr "Dizinden ve haritadan çıkarılacak yazı ID'leri, virgülle ayırın."
+
+#: includes/class-admin.php:351
+msgid "Additional internal domains"
+msgstr "Ek iç alan adları"
+
+#: includes/class-admin.php:351
+msgid "Old domains or aliases whose links should be treated as internal, one per line."
+msgstr "Linkleri iç link sayılacak eski alan adları veya takma adlar, her satıra bir tane."
+
+#: includes/class-admin.php:352
+msgid "Weakly linked threshold (inbound links)"
+msgstr "Zayıf link eşiği (gelen link sayısı)"
+
+#: includes/class-admin.php:357
+msgid "Notifications and display"
+msgstr "Bildirimler ve görünüm"
+
+#: includes/class-admin.php:359
+msgid "Email digest of new broken links"
+msgstr "Yeni kırık linkler için e-posta özeti"
+
+#: includes/class-admin.php:359
+msgid "Sent only when new problems were found."
+msgstr "Yalnızca yeni sorun bulunduğunda gönderilir."
+
+#: includes/class-admin.php:362
+msgid "Digest frequency"
+msgstr "Özet sıklığı"
+
+#: includes/class-admin.php:364
+msgid "Daily"
+msgstr "Günlük"
+
+#: includes/class-admin.php:365
+msgid "Weekly"
+msgstr "Haftalık"
+
+#. translators: %s: admin email address
+#: includes/class-admin.php:370
+msgid "Send digest to"
+msgstr "Özetin gönderileceği adres"
+
+#. translators: %s: admin email address
+#: includes/class-admin.php:370
+#, php-format
+msgid "Leave empty to use %s."
+msgstr "Boş bırakırsanız %s kullanılır."
+
+#: includes/class-admin.php:371
+msgid "Strike through broken links on the site"
+msgstr "Sitede kırık linklerin üstünü çiz"
+
+#: includes/class-admin.php:371
+msgid "Adds a class and a line-through style to broken links in post content for visitors."
+msgstr "Ziyaretçiler için yazı içeriğindeki kırık linklere bir sınıf ve üstü çizili stil ekler."
+
+#: includes/class-admin.php:372
+msgid "Show broken link count in the admin bar"
+msgstr "Kırık link sayısını yönetim çubuğunda göster"
+
+#: includes/class-admin.php:377
+msgid "Data"
+msgstr "Veri"
+
+#: includes/class-admin.php:379
+msgid "Keep undo history for (days)"
+msgstr "Geri alma geçmişini sakla (gün)"
+
+#: includes/class-admin.php:380
+msgid "Keep data when the plugin is deleted"
+msgstr "Eklenti silindiğinde verileri koru"
+
+#: includes/class-admin.php:380
+msgid "When off, deleting the plugin removes its tables and settings."
+msgstr "Kapalıyken eklentiyi silmek tablolarını ve ayarlarını kaldırır."
+
+#: includes/class-admin.php:385
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: includes/class-admin.php:480
+#: assets/js/editor-sidebar.js:222
+msgid "Link health"
+msgstr "Link sağlığı"
+
+#: includes/class-admin.php:507
+msgid "No content has been scanned yet."
+msgstr "Henüz hiçbir içerik taranmadı."
+
+#: includes/class-admin.php:507
+msgid "Start a scan"
+msgstr "Taramayı başlat"
+
+#: includes/class-admin.php:512
+#: assets/js/overview.js:60
+msgid "Link health score"
+msgstr "Link sağlığı puanı"
+
+#. translators: %s: number of content items
+#: includes/class-admin.php:516
+#, php-format
+msgid "%s content item analysed"
+msgid_plural "%s content items analysed"
+msgstr[0] "%s içerik incelendi"
+msgstr[1] "%s içerik incelendi"
+
+#: includes/class-admin.php:522
+#: assets/js/overview.js:183
+msgid "Orphans"
+msgstr "Yetim sayfalar"
+
+#: includes/class-admin.php:523
+#: assets/js/overview.js:41
+#: assets/js/overview.js:184
+msgid "Dead ends"
+msgstr "Çıkmaz sayfalar"
+
+#: includes/class-admin.php:526
+#: assets/js/overview.js:89
+msgid "Open link map"
+msgstr "Link haritasını aç"
+
+#: includes/class-admin.php:552
+msgid "You do not have permission to export."
+msgstr "Dışa aktarma izniniz yok."
+
+#: includes/class-cron.php:42
+msgid "Every 15 minutes (Doruva Linkchecker)"
+msgstr "15 dakikada bir (Doruva Linkchecker)"
+
+#: includes/class-link-editor.php:193
+msgid "The source or target content no longer exists or is not published."
+msgstr "Kaynak veya hedef içerik artık yok ya da yayımlanmamış."
+
+#: includes/class-link-editor.php:212
+msgid "The phrase could not be found anymore. The content may have changed; refresh the suggestions."
+msgstr "İfade artık bulunamadı. İçerik değişmiş olabilir; önerileri yenileyin."
+
+#: includes/class-link-editor.php:244
+#: includes/class-link-editor.php:302
+msgid "You are not allowed to edit this content."
+msgstr "Bu içeriği düzenleme izniniz yok."
+
+#: includes/class-link-editor.php:248
+msgid "Nothing to change."
+msgstr "Değiştirilecek bir şey yok."
+
+#: includes/class-link-editor.php:294
+#: includes/class-link-editor.php:319
+msgid "Nothing to undo."
+msgstr "Geri alınacak bir şey yok."
+
+#: includes/class-link-editor.php:299
+msgid "The content was edited after this change. Use the revisions screen to restore an earlier version."
+msgstr "İçerik bu değişiklikten sonra düzenlenmiş. Önceki bir sürümü geri yüklemek için revizyonlar ekranını kullanın."
+
+#: includes/class-link-editor.php:361
+msgid "Link not found."
+msgstr "Link bulunamadı."
+
+#. translators: %d: number of broken links
+#: includes/class-notifications.php:73
+#: assets/js/editor-sidebar.js:271
+#, php-format,js-format
+msgid "%d broken link"
+msgid_plural "%d broken links"
+msgstr[0] "%d kırık link"
+msgstr[1] "%d kırık link"
+
+#. translators: %s: site name
+#: includes/class-notifications.php:107
+#, php-format
+msgid "[%s] Link report: broken links found"
+msgstr "[%s] Link raporu: kırık linkler bulundu"
+
+#. translators: 1: new broken links, 2: total broken links
+#: includes/class-notifications.php:109
+#, php-format
+msgid "New broken links: %1$d. Total links with problems: %2$d."
+msgstr "Yeni kırık linkler: %1$d. Sorunlu toplam link: %2$d."
+
+#: includes/class-repository.php:83
+#: includes/class-repository.php:776
+msgid "(no title)"
+msgstr "(başlıksız)"
+
+#. translators: %s: template part title
+#: includes/class-repository.php:756
+#, php-format
+msgid "Template: %s"
+msgstr "Şablon: %s"
+
+#. translators: %s: menu name
+#: includes/class-repository.php:763
+#, php-format
+msgid "Menu: %s"
+msgstr "Menü: %s"
+
+#. translators: %s: widget ID
+#: includes/class-repository.php:768
+#, php-format
+msgid "Widget: %s"
+msgstr "Widget: %s"
+
+#: includes/class-rest.php:296
+msgid "Content not found."
+msgstr "İçerik bulunamadı."
+
+#: includes/class-rest.php:378
+msgid "Missing phrase."
+msgstr "İfade eksik."
+
+#: includes/class-rest.php:446
+msgid "No links selected."
+msgstr "Link seçilmedi."
+
+#: includes/class-rest.php:486
+msgid "Please enter a valid URL."
+msgstr "Lütfen geçerli bir URL girin."
+
+#: includes/class-rest.php:497
+msgid "Unknown action."
+msgstr "Bilinmeyen işlem."
+
+#: assets/js/admin.js:126
+#: assets/js/broken.js:312
+msgid "never"
+msgstr "hiç"
+
+#: assets/js/admin.js:131
+msgid "just now"
+msgstr "az önce"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:134
+#, js-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d dakika önce"
+msgstr[1] "%d dakika önce"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:137
+#, js-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d saat önce"
+msgstr[1] "%d saat önce"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:139
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün önce"
+msgstr[1] "%d gün önce"
+
+#: assets/js/admin.js:143
+#: assets/js/editor-sidebar.js:27
+msgid "Orphan"
+msgstr "Yetim"
+
+#: assets/js/admin.js:144
+#: assets/js/editor-sidebar.js:28
+msgid "Dead end"
+msgstr "Çıkmaz"
+
+#: assets/js/admin.js:145
+#: assets/js/editor-sidebar.js:29
+msgid "Weak"
+msgstr "Zayıf"
+
+#: assets/js/admin.js:146
+#: assets/js/editor-sidebar.js:30
+msgid "Healthy"
+msgstr "Sağlıklı"
+
+#: assets/js/admin.js:149
+msgid "No other content links here."
+msgstr "Başka hiçbir içerik buraya link vermiyor."
+
+#: assets/js/admin.js:150
+msgid "Does not link to any other content."
+msgstr "Başka hiçbir içeriğe link vermiyor."
+
+#: assets/js/admin.js:151
+msgid "Only a few internal links point here."
+msgstr "Buraya yalnızca birkaç iç link geliyor."
+
+#: assets/js/admin.js:152
+msgid "Linked from and linking to other content."
+msgstr "Diğer içeriklerden link alıyor ve onlara link veriyor."
+
+#: assets/js/admin.js:155
+msgid "OK"
+msgstr "Sorunsuz"
+
+#: assets/js/admin.js:156
+msgid "Redirect"
+msgstr "Yönlendirme"
+
+#: assets/js/admin.js:157
+#: assets/js/content.js:117
+#: assets/js/editor-sidebar.js:229
+#: assets/js/map.js:847
+#: assets/js/reports.js:110
+msgid "Broken"
+msgstr "Kırık"
+
+#: assets/js/admin.js:158
+msgid "Timeout"
+msgstr "Zaman aşımı"
+
+#: assets/js/admin.js:159
+msgid "DNS error"
+msgstr "DNS hatası"
+
+#: assets/js/admin.js:160
+msgid "SSL error"
+msgstr "SSL hatası"
+
+#: assets/js/admin.js:161
+#: assets/js/broken.js:227
+msgid "Not checked"
+msgstr "Kontrol edilmedi"
+
+#: assets/js/admin.js:162
+msgid "Excluded"
+msgstr "Hariç tutuldu"
+
+#: assets/js/admin.js:167
+msgid "The linked content was deleted."
+msgstr "Link verilen içerik silinmiş."
+
+#: assets/js/admin.js:168
+msgid "The linked content is in the trash."
+msgstr "Link verilen içerik çöp kutusunda."
+
+#: assets/js/admin.js:169
+msgid "The linked content is not published (draft)."
+msgstr "Link verilen içerik yayımlanmamış (taslak)."
+
+#: assets/js/admin.js:170
+msgid "The linked content is scheduled and not live yet."
+msgstr "Link verilen içerik zamanlanmış, henüz yayında değil."
+
+#: assets/js/admin.js:171
+msgid "The linked content is private."
+msgstr "Link verilen içerik özel."
+
+#: assets/js/admin.js:172
+msgid "The linked content is not published."
+msgstr "Link verilen içerik yayımlanmamış."
+
+#: assets/js/admin.js:173
+msgid "The file does not exist in the uploads folder."
+msgstr "Dosya yüklemeler klasöründe bulunmuyor."
+
+#: assets/js/admin.js:174
+msgid "The category or tag does not exist."
+msgstr "Kategori veya etiket mevcut değil."
+
+#: assets/js/admin.js:175
+msgid "Excluded by your settings."
+msgstr "Ayarlarınız gereği hariç tutuldu."
+
+#: assets/js/admin.js:177
+msgid "The server did not respond."
+msgstr "Sunucu yanıt vermedi."
+
+#: assets/js/admin.js:183
+msgid "The domain name could not be resolved."
+msgstr "Alan adı çözümlenemedi."
+
+#: assets/js/admin.js:186
+msgid "The server took too long to respond."
+msgstr "Sunucunun yanıt vermesi çok uzun sürdü."
+
+#: assets/js/admin.js:189
+msgid "The SSL certificate could not be verified."
+msgstr "SSL sertifikası doğrulanamadı."
+
+#: assets/js/admin.js:192
+msgid "Page not found (404)."
+msgstr "Sayfa bulunamadı (404)."
+
+#: assets/js/admin.js:195
+msgid "Page permanently removed (410)."
+msgstr "Sayfa kalıcı olarak kaldırılmış (410)."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:198
+#, js-format
+msgid "Server error (%d)."
+msgstr "Sunucu hatası (%d)."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:201
+#, js-format
+msgid "Request refused (%d)."
+msgstr "İstek reddedildi (%d)."
+
+#: assets/js/admin.js:238
+msgid "Something went wrong. Please try again."
+msgstr "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+
+#: assets/js/admin.js:279
+#: assets/js/editor-sidebar.js:259
+msgid "Undo"
+msgstr "Geri al"
+
+#: assets/js/admin.js:285
+#: assets/js/editor-sidebar.js:212
+msgid "Change undone."
+msgstr "Değişiklik geri alındı."
+
+#: assets/js/admin.js:353
+msgid "Close"
+msgstr "Kapat"
+
+#: assets/js/admin.js:379
+#: assets/js/broken.js:120
+msgid "Cancel"
+msgstr "Vazgeç"
+
+#: assets/js/admin.js:383
+msgid "Continue"
+msgstr "Devam et"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:506
+#, js-format
+msgid "Link health score %s out of 100"
+msgstr "Link sağlığı puanı 100 üzerinden %s"
+
+#: assets/js/admin.js:547
+msgid "Select all"
+msgstr "Tümünü seç"
+
+#: assets/js/admin.js:594
+msgid "Select row"
+msgstr "Satırı seç"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:625
+#, js-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s öğe"
+msgstr[1] "%s öğe"
+
+#: assets/js/admin.js:626
+msgid "Previous"
+msgstr "Önceki"
+
+#: assets/js/admin.js:629
+msgid "Next"
+msgstr "Sonraki"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/admin.js:634
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr "Sayfa %1$s / %2$s"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/admin.js:689
+#, js-format
+msgid "Scanning content… %1$s of %2$s (%3$s%%)"
+msgstr "İçerik taranıyor… %1$s / %2$s (%%%3$s)"
+
+#: assets/js/admin.js:690
+msgid "Scan progress"
+msgstr "Tarama ilerlemesi"
+
+#: assets/js/admin.js:691
+msgid "Pause"
+msgstr "Duraklat"
+
+#: assets/js/admin.js:712
+msgid "Scan paused. It will continue in the background later or when you start it again."
+msgstr "Tarama duraklatıldı. Daha sonra arka planda ya da yeniden başlattığınızda devam edecek."
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/admin.js:734
+#, js-format
+msgid "Scan complete: %1$s items, %2$s links."
+msgstr "Tarama tamamlandı: %1$s öğe, %2$s link."
+
+#: assets/js/admin.js:759
+msgid "Rescan"
+msgstr "Yeniden tara"
+
+#: assets/js/admin.js:767
+msgid "Rebuild the link index from all content"
+msgstr "Link dizinini tüm içerikten yeniden oluştur"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:51
+#, js-format
+msgid "%s link re-checked."
+msgid_plural "%s links re-checked."
+msgstr[0] "%s link yeniden kontrol edildi."
+msgstr[1] "%s link yeniden kontrol edildi."
+
+#: assets/js/broken.js:54
+msgid "Marked as not broken."
+msgstr "Kırık değil olarak işaretlendi."
+
+#: assets/js/broken.js:57
+msgid "Link restored to the list."
+msgstr "Link listeye geri alındı."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:60
+#, js-format
+msgid "Removed %s link (text kept)."
+msgid_plural "Removed %s links (text kept)."
+msgstr[0] "%s link kaldırıldı (metin korundu)."
+msgstr[1] "%s link kaldırıldı (metin korundu)."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:63
+#, js-format
+msgid "Added nofollow to %s link."
+msgid_plural "Added nofollow to %s links."
+msgstr[0] "%s linke nofollow eklendi."
+msgstr[1] "%s linke nofollow eklendi."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:66
+#: assets/js/reports.js:134
+#: assets/js/reports.js:158
+#, js-format
+msgid "Updated %s link."
+msgid_plural "Updated %s links."
+msgstr[0] "%s link güncellendi."
+msgstr[1] "%s link güncellendi."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:69
+#, js-format
+msgid "%s occurrence was skipped (button, menu item or no permission)."
+msgid_plural "%s occurrences were skipped (buttons, menu items or no permission)."
+msgstr[0] "%s yer atlandı (buton, menü öğesi veya yetki yok)."
+msgstr[1] "%s yer atlandı (butonlar, menü öğeleri veya yetki yok)."
+
+#: assets/js/broken.js:85
+msgid "Search your content…"
+msgstr "İçeriğinizde arayın…"
+
+#: assets/js/broken.js:85
+msgid "Search your content"
+msgstr "İçeriğinizde arayın"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:109
+#, js-format
+msgid "The new URL replaces this link in %s place. A revision is saved for every changed post."
+msgid_plural "The new URL replaces this link in %s places. A revision is saved for every changed post."
+msgstr[0] "Yeni URL bu linkin geçtiği %s yerde eskisinin yerini alır. Değişen her yazı için bir revizyon kaydedilir."
+msgstr[1] "Yeni URL bu linkin geçtiği %s yerde eskisinin yerini alır. Değişen her yazı için bir revizyon kaydedilir."
+
+#: assets/js/broken.js:110
+msgid "Current URL"
+msgstr "Mevcut URL"
+
+#: assets/js/broken.js:112
+msgid "New URL"
+msgstr "Yeni URL"
+
+#: assets/js/broken.js:117
+msgid "Edit link URL everywhere"
+msgstr "Link URL'sini her yerde düzenle"
+
+#: assets/js/broken.js:121
+msgid "Replace URL"
+msgstr "URL'yi değiştir"
+
+#: assets/js/broken.js:135
+msgid "Remove links?"
+msgstr "Linkler kaldırılsın mı?"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:136
+#, js-format
+msgid "The link will be removed from %s place but its text stays in the content. You can undo this right after."
+msgid_plural "The links will be removed from %s places but their text stays in the content. You can undo this right after."
+msgstr[0] "Link %s yerden kaldırılacak, ancak metni içerikte kalacak. Hemen ardından geri alabilirsiniz."
+msgstr[1] "Linkler %s yerden kaldırılacak, ancak metinleri içerikte kalacak. Hemen ardından geri alabilirsiniz."
+
+#: assets/js/broken.js:137
+#: assets/js/broken.js:158
+#: assets/js/broken.js:259
+msgid "Unlink"
+msgstr "Linki kaldır"
+
+#: assets/js/broken.js:150
+msgid "Edit URL"
+msgstr "URL'yi düzenle"
+
+#: assets/js/broken.js:154
+#: assets/js/overview.js:187
+msgid "Update to final URL"
+msgstr "Son URL ile güncelle"
+
+#: assets/js/broken.js:161
+#: assets/js/broken.js:250
+msgid "Recheck"
+msgstr "Yeniden kontrol et"
+
+#: assets/js/broken.js:165
+msgid "Restore"
+msgstr "Geri yükle"
+
+#: assets/js/broken.js:169
+#: assets/js/broken.js:181
+msgid "Not broken"
+msgstr "Kırık değil"
+
+#: assets/js/broken.js:174
+#: assets/js/broken.js:256
+msgid "Add nofollow"
+msgstr "Nofollow ekle"
+
+#: assets/js/broken.js:183
+#: assets/js/overview.js:99
+msgid "Internal"
+msgstr "İç"
+
+#: assets/js/broken.js:183
+#: assets/js/content.js:114
+#: assets/js/editor-sidebar.js:228
+#: assets/js/overview.js:100
+msgid "External"
+msgstr "Harici"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:201
+#, js-format
+msgid "+ %s more"
+msgstr "+ %s tane daha"
+
+#: assets/js/broken.js:208
+msgid "Point the link to the final URL to save a redirect hop."
+msgstr "Bir yönlendirme adımını atlamak için linki son URL'ye yönlendirin."
+
+#: assets/js/broken.js:210
+msgid "Use this"
+msgstr "Bunu kullan"
+
+#: assets/js/broken.js:214
+msgid "Did you mean"
+msgstr "Bunu mu demek istediniz"
+
+#: assets/js/broken.js:225
+msgid "Problems"
+msgstr "Sorunlar"
+
+#: assets/js/broken.js:226
+msgid "Redirects"
+msgstr "Yönlendirmeler"
+
+#: assets/js/broken.js:228
+msgid "Marked OK"
+msgstr "Sorunsuz işaretlenenler"
+
+#: assets/js/broken.js:229
+msgid "All links"
+msgstr "Tüm linkler"
+
+#: assets/js/broken.js:236
+msgid "Link view"
+msgstr "Link görünümü"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:248
+#, js-format
+msgid "%s selected"
+msgid_plural "%s selected"
+msgstr[0] "%s seçili"
+msgstr[1] "%s seçili"
+
+#: assets/js/broken.js:253
+msgid "Mark not broken"
+msgstr "Kırık değil olarak işaretle"
+
+#: assets/js/broken.js:262
+msgid "Clear selection"
+msgstr "Seçimi temizle"
+
+#: assets/js/broken.js:289
+msgid "No broken links"
+msgstr "Kırık link yok"
+
+#: assets/js/broken.js:289
+msgid "Nothing to show"
+msgstr "Gösterilecek bir şey yok"
+
+#: assets/js/broken.js:290
+msgid "Every checked link works. Linkchecker keeps watching in the background."
+msgstr "Kontrol edilen tüm linkler çalışıyor. Linkchecker arka planda izlemeye devam ediyor."
+
+#: assets/js/broken.js:290
+msgid "There are no links in this view."
+msgstr "Bu görünümde link yok."
+
+#: assets/js/broken.js:308
+msgid "Link"
+msgstr "Link"
+
+#: assets/js/broken.js:309
+#: assets/js/reports.js:151
+msgid "Found in"
+msgstr "Bulunduğu yer"
+
+#: assets/js/broken.js:310
+msgid "Suggested fix"
+msgstr "Önerilen düzeltme"
+
+#: assets/js/broken.js:311
+msgid "Checked"
+msgstr "Kontrol"
+
+#: assets/js/broken.js:327
+msgid "Check now"
+msgstr "Şimdi kontrol et"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/broken.js:331
+#, js-format
+msgid "Checked %1$s URLs, %2$s waiting."
+msgstr "%1$s URL kontrol edildi, %2$s bekliyor."
+
+#: assets/js/broken.js:339
+#: assets/js/content.js:141
+#: assets/js/reports.js:16
+msgid "Export CSV"
+msgstr "CSV olarak dışa aktar"
+
+#: assets/js/broken.js:344
+msgid "Only internal links are being checked. External checking is off because it sends requests to other websites — turn it on in Settings when you are ready."
+msgstr "Yalnızca iç linkler kontrol ediliyor. Harici kontrol, diğer sitelere istek gönderdiği için kapalı — hazır olduğunuzda Ayarlar'dan açın."
+
+#: assets/js/broken.js:344
+msgid "Enable external checking"
+msgstr "Harici kontrolü etkinleştir"
+
+#: assets/js/broken.js:351
+msgid "Search URL or anchor…"
+msgstr "URL veya bağlantı metninde ara…"
+
+#: assets/js/broken.js:357
+msgid "Internal & external"
+msgstr "İç ve harici"
+
+#: assets/js/broken.js:358
+msgid "Internal only"
+msgstr "Yalnızca iç"
+
+#: assets/js/broken.js:359
+msgid "External only"
+msgstr "Yalnızca harici"
+
+#: assets/js/broken.js:364
+msgid "Link scope"
+msgstr "Link kapsamı"
+
+#: assets/js/broken.js:367
+msgid "Showing one post — clear"
+msgstr "Tek bir yazı gösteriliyor — temizle"
+
+#: assets/js/content.js:40
+msgid "All"
+msgstr "Tümü"
+
+#: assets/js/content.js:50
+msgid "Filter by status"
+msgstr "Duruma göre filtrele"
+
+#: assets/js/content.js:62
+msgid "Show on map"
+msgstr "Haritada göster"
+
+#: assets/js/content.js:63
+#: assets/js/map.js:865
+#: assets/js/suggestions.js:118
+msgid "Edit"
+msgstr "Düzenle"
+
+#: assets/js/content.js:64
+#: assets/js/map.js:866
+#: assets/js/suggestions.js:119
+msgid "View"
+msgstr "Görüntüle"
+
+#: assets/js/content.js:87
+msgid "No orphans found"
+msgstr "Yetim sayfa bulunamadı"
+
+#: assets/js/content.js:87
+msgid "Nothing matches these filters"
+msgstr "Bu filtrelere uyan bir şey yok"
+
+#: assets/js/content.js:88
+msgid "Try a different search or clear the filters."
+msgstr "Farklı bir arama deneyin veya filtreleri temizleyin."
+
+#: assets/js/content.js:88
+msgid "Great — there is nothing to fix in this group."
+msgstr "Harika — bu grupta düzeltilecek bir şey yok."
+
+#: assets/js/content.js:105
+msgid "Status"
+msgstr "Durum"
+
+#: assets/js/content.js:108
+#: assets/js/editor-sidebar.js:226
+#: assets/js/map.js:845
+msgid "Inbound"
+msgstr "Gelen"
+
+#: assets/js/content.js:111
+#: assets/js/editor-sidebar.js:227
+#: assets/js/map.js:846
+msgid "Outbound"
+msgstr "Giden"
+
+#: assets/js/content.js:120
+#: assets/js/map.js:848
+msgid "Words"
+msgstr "Kelime"
+
+#: assets/js/content.js:123
+msgid "Modified"
+msgstr "Değiştirilme"
+
+#: assets/js/content.js:146
+msgid "All content types"
+msgstr "Tüm içerik türleri"
+
+#: assets/js/content.js:150
+#: assets/js/map.js:1184
+msgid "All categories"
+msgstr "Tüm kategoriler"
+
+#: assets/js/content.js:157
+msgid "Search titles…"
+msgstr "Başlıklarda ara…"
+
+#: assets/js/content.js:166
+#: assets/js/map.js:1182
+msgid "Content type"
+msgstr "İçerik türü"
+
+#: assets/js/content.js:171
+#: assets/js/map.js:1192
+msgid "Category"
+msgstr "Kategori"
+
+#: assets/js/editor-sidebar.js:155
+msgid "Could not load link data."
+msgstr "Link verileri yüklenemedi."
+
+#: assets/js/editor-sidebar.js:189
+msgid "Link added. Save the post to keep it."
+msgstr "Link eklendi. Korumak için yazıyı kaydedin."
+
+#: assets/js/editor-sidebar.js:191
+msgid "The phrase was not found in an editable paragraph. It may be inside a heading or another link."
+msgstr "İfade düzenlenebilir bir paragrafta bulunamadı. Bir başlığın veya başka bir linkin içinde olabilir."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/editor-sidebar.js:200
+#, js-format
+msgid "Link added in “%s”."
+msgstr "“%s” içine link eklendi."
+
+#: assets/js/editor-sidebar.js:223
+msgid "This content is not part of the link index yet (it may be unpublished or excluded). Publish it to see its links."
+msgstr "Bu içerik henüz link dizininde değil (yayımlanmamış veya hariç tutulmuş olabilir). Linklerini görmek için yayımlayın."
+
+#: assets/js/editor-sidebar.js:231
+msgid "Counts reflect the last saved version."
+msgstr "Sayılar son kaydedilen sürümü yansıtır."
+
+#: assets/js/editor-sidebar.js:233
+msgid "Refresh"
+msgstr "Yenile"
+
+#: assets/js/editor-sidebar.js:234
+msgid "Open on link map"
+msgstr "Link haritasında aç"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/editor-sidebar.js:238
+#, js-format
+msgid "Links to add here (%d)"
+msgstr "Buraya eklenecek linkler (%d)"
+
+#: assets/js/editor-sidebar.js:244
+msgid "Added"
+msgstr "Eklendi"
+
+#: assets/js/editor-sidebar.js:246
+msgid "Add link"
+msgstr "Link ekle"
+
+#: assets/js/editor-sidebar.js:248
+msgid "No phrases in this content match other pages yet."
+msgstr "Bu içerikteki ifadeler henüz başka sayfalarla eşleşmiyor."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/editor-sidebar.js:251
+#, js-format
+msgid "Could link here (%d)"
+msgstr "Buraya link verebilecekler (%d)"
+
+#: assets/js/editor-sidebar.js:261
+msgid "Insert link in that post"
+msgstr "O yazıya link ekle"
+
+#: assets/js/editor-sidebar.js:263
+msgid "No other content mentions this topic without linking to it."
+msgstr "Başka hiçbir içerik bu konudan link vermeden bahsetmiyor."
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/map.js:647
+#, js-format
+msgid "%1$s in · %2$s out"
+msgstr "%1$s gelen · %2$s giden"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:647
+#, js-format
+msgid "%s broken"
+msgid_plural "%s broken"
+msgstr[0] "%s kırık"
+msgstr[1] "%s kırık"
+
+#: assets/js/map.js:836
+msgid "Content details"
+msgstr "İçerik ayrıntıları"
+
+#: assets/js/map.js:840
+msgid "Close panel"
+msgstr "Paneli kapat"
+
+#: assets/js/map.js:857
+msgid "Synthetic node — no details available."
+msgstr "Sentetik düğüm — ayrıntı yok."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:913
+#, js-format
+msgid "Linked from (%s)"
+msgstr "Gelen linkler (%s)"
+
+#: assets/js/map.js:914
+msgid "No content links here yet."
+msgstr "Buraya henüz hiçbir içerik link vermiyor."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:915
+#, js-format
+msgid "Links to (%s)"
+msgstr "Verdiği linkler (%s)"
+
+#: assets/js/map.js:916
+msgid "This page does not link to other content."
+msgstr "Bu sayfa başka içeriğe link vermiyor."
+
+#: assets/js/map.js:923
+#: assets/js/overview.js:151
+msgid "Fix"
+msgstr "Düzelt"
+
+#: assets/js/map.js:926
+msgid "Could link here"
+msgstr "Buraya link verebilecekler"
+
+#: assets/js/map.js:934
+msgid "No matching sentences found in other content."
+msgstr "Diğer içeriklerde eşleşen cümle bulunamadı."
+
+#: assets/js/map.js:940
+msgid "Insert"
+msgstr "Ekle"
+
+#: assets/js/map.js:943
+msgid "Linked"
+msgstr "Linklendi"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/map.js:945
+#: assets/js/suggestions.js:67
+#, js-format
+msgid "Linked “%1$s” in “%2$s”."
+msgstr "“%2$s” içinde “%1$s” linklendi."
+
+#: assets/js/map.js:969
+msgid "Find suggestions"
+msgstr "Öneri bul"
+
+#: assets/js/map.js:1050
+msgid "Other / none"
+msgstr "Diğer / yok"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/map.js:1053
+#, js-format
+msgid "%1$s pages · %2$s links · node size = inbound links · arrows show link direction"
+msgstr "%1$s sayfa · %2$s link · düğüm boyutu = gelen link · oklar link yönünü gösterir"
+
+#: assets/js/map.js:1079
+msgid "Find a page…"
+msgstr "Sayfa bul…"
+
+#: assets/js/map.js:1079
+msgid "Find a page on the map"
+msgstr "Haritada sayfa bul"
+
+#: assets/js/map.js:1162
+msgid "PNG exported."
+msgstr "PNG dışa aktarıldı."
+
+#: assets/js/map.js:1167
+msgid "Interactive map of internal links. Use the search box to find a page; plus and minus keys zoom, arrow keys pan, 0 fits the map."
+msgstr "İç linklerin etkileşimli haritası. Sayfa bulmak için arama kutusunu kullanın; artı ve eksi tuşları yakınlaştırır, ok tuşları kaydırır, 0 haritayı sığdırır."
+
+#: assets/js/map.js:1172
+msgid "All types"
+msgstr "Tüm türler"
+
+#: assets/js/map.js:1195
+msgid "All content"
+msgstr "Tüm içerik"
+
+#: assets/js/map.js:1196
+msgid "Needs links only"
+msgstr "Yalnızca link isteyenler"
+
+#: assets/js/map.js:1197
+msgid "Orphans only"
+msgstr "Yalnızca yetimler"
+
+#: assets/js/map.js:1202
+msgid "Show"
+msgstr "Göster"
+
+#: assets/js/map.js:1205
+msgid "Color: link status"
+msgstr "Renk: link durumu"
+
+#: assets/js/map.js:1206
+msgid "Color: content type"
+msgstr "Renk: içerik türü"
+
+#: assets/js/map.js:1207
+msgid "Color: category"
+msgstr "Renk: kategori"
+
+#: assets/js/map.js:1212
+msgid "Color nodes by"
+msgstr "Düğümleri renklendir"
+
+#: assets/js/map.js:1218
+msgid "Cluster"
+msgstr "Kümele"
+
+#: assets/js/map.js:1223
+msgid "Group nodes by category"
+msgstr "Düğümleri kategoriye göre grupla"
+
+#: assets/js/map.js:1224
+msgid "Freeze"
+msgstr "Dondur"
+
+#: assets/js/map.js:1234
+msgid "Freeze or resume the physics simulation"
+msgstr "Fizik simülasyonunu dondur veya devam ettir"
+
+#: assets/js/map.js:1235
+msgid "Labels"
+msgstr "Etiketler"
+
+#: assets/js/map.js:1242
+msgid "Switch dark / light canvas"
+msgstr "Koyu / açık tuval"
+
+#: assets/js/map.js:1249
+msgid "Export PNG"
+msgstr "PNG dışa aktar"
+
+#: assets/js/map.js:1250
+msgid "Full screen"
+msgstr "Tam ekran"
+
+#: assets/js/map.js:1258
+msgid "Zoom in"
+msgstr "Yakınlaştır"
+
+#: assets/js/map.js:1261
+msgid "Zoom out"
+msgstr "Uzaklaştır"
+
+#: assets/js/map.js:1264
+msgid "Fit to screen"
+msgstr "Ekrana sığdır"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:1270
+#, js-format
+msgid "Performance preview with %s synthetic pages — not your content"
+msgstr "%s sentetik sayfa ile performans önizlemesi — sizin içeriğiniz değil"
+
+#: assets/js/map.js:1294
+msgid "Table view"
+msgstr "Tablo görünümü"
+
+#: assets/js/map.js:1295
+msgid "Building the link map…"
+msgstr "Link haritası oluşturuluyor…"
+
+#: assets/js/map.js:1301
+msgid "The map is empty"
+msgstr "Harita boş"
+
+#: assets/js/map.js:1301
+msgid "Run a scan first. The map shows every published page as a dot and every internal link as a line."
+msgstr "Önce bir tarama çalıştırın. Harita, yayımlanmış her sayfayı bir nokta, her iç linki bir çizgi olarak gösterir."
+
+#: assets/js/map.js:1301
+#: assets/js/overview.js:169
+msgid "Scan my content"
+msgstr "İçeriğimi tara"
+
+#: assets/js/overview.js:14
+msgid "Not enough data yet"
+msgstr "Henüz yeterli veri yok"
+
+#: assets/js/overview.js:17
+msgid "Excellent internal linking"
+msgstr "Mükemmel iç linkleme"
+
+#: assets/js/overview.js:20
+msgid "Good, with room to improve"
+msgstr "İyi, ama geliştirilebilir"
+
+#: assets/js/overview.js:23
+msgid "Needs attention"
+msgstr "İlgi gerekiyor"
+
+#: assets/js/overview.js:25
+msgid "Poorly connected site"
+msgstr "Zayıf bağlantılı site"
+
+#: assets/js/overview.js:40
+msgid "Orphan content"
+msgstr "Yetim içerik"
+
+#: assets/js/overview.js:42
+msgid "Weakly linked content"
+msgstr "Zayıf linklenmiş içerik"
+
+#: assets/js/overview.js:44
+msgid "Low link density"
+msgstr "Düşük link yoğunluğu"
+
+#: assets/js/overview.js:50
+msgid "How is this calculated?"
+msgstr "Nasıl hesaplanıyor?"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/overview.js:62
+#, js-format
+msgid "Based on %1$s content items and %2$s internal connections."
+msgstr "%1$s içerik ve %2$s iç bağlantıya dayanır."
+
+#: assets/js/overview.js:75
+#: assets/js/overview.js:88
+msgid "Content by linking status"
+msgstr "Link durumuna göre içerik"
+
+#: assets/js/overview.js:88
+msgid "Every page should be reachable from other pages and lead somewhere."
+msgstr "Her sayfaya başka sayfalardan ulaşılabilmeli ve her sayfa bir yere çıkmalı."
+
+#: assets/js/overview.js:101
+msgid "Files & media"
+msgstr "Dosyalar ve medya"
+
+#: assets/js/overview.js:102
+msgid "Same-page anchors"
+msgstr "Sayfa içi çapalar"
+
+#: assets/js/overview.js:108
+#: assets/js/overview.js:118
+msgid "Links by type"
+msgstr "Türe göre linkler"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:118
+#, js-format
+msgid "%s links found in content, menus and widgets."
+msgstr "İçerik, menü ve widget'larda %s link bulundu."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:132
+#: assets/js/suggestions.js:180
+#, js-format
+msgid "%s inbound"
+msgid_plural "%s inbound"
+msgstr[0] "%s gelen"
+msgstr[1] "%s gelen"
+
+#: assets/js/overview.js:137
+msgid "Most linked content"
+msgstr "En çok link alan içerikler"
+
+#: assets/js/overview.js:138
+msgid "No internal links between your content yet."
+msgstr "İçerikleriniz arasında henüz iç link yok."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:149
+#, js-format
+msgid "%s word"
+msgid_plural "%s words"
+msgstr[0] "%s kelime"
+msgstr[1] "%s kelime"
+
+#: assets/js/overview.js:156
+msgid "Orphans to pull in"
+msgstr "Siteye bağlanması gereken yetimler"
+
+#: assets/js/overview.js:156
+msgid "Nothing links to these pages, so visitors and search engines rarely find them."
+msgstr "Bu sayfalara hiçbir şey link vermiyor; bu yüzden ziyaretçiler ve arama motorları onları nadiren buluyor."
+
+#: assets/js/overview.js:157
+msgid "View all"
+msgstr "Tümünü gör"
+
+#: assets/js/overview.js:159
+msgid "No orphans"
+msgstr "Yetim sayfa yok"
+
+#: assets/js/overview.js:159
+msgid "Every piece of content has at least one internal link pointing to it."
+msgstr "Her içeriğe en az bir iç link geliyor."
+
+#: assets/js/overview.js:174
+msgid "Building your link index…"
+msgstr "Link dizininiz oluşturuluyor…"
+
+#: assets/js/overview.js:174
+msgid "Let’s map your internal links"
+msgstr "Haydi iç linklerinizin haritasını çıkaralım"
+
+#: assets/js/overview.js:175
+msgid "Linkchecker reads every published post and page, finds all links and builds a map of how your content is connected. This runs in small batches and you can leave the page at any time."
+msgstr "Linkchecker yayımlanmış her yazıyı ve sayfayı okur, tüm linkleri bulur ve içeriğinizin nasıl bağlandığını gösteren bir harita oluşturur. Bu işlem küçük parçalar halinde çalışır; sayfadan istediğiniz zaman ayrılabilirsiniz."
+
+#: assets/js/overview.js:182
+msgid "Content analysed"
+msgstr "İncelenen içerik"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/overview.js:182
+#, js-format
+msgid "Avg. %1$s in · %2$s out"
+msgstr "Ort. %1$s gelen · %2$s giden"
+
+#: assets/js/overview.js:183
+msgid "0 inbound links"
+msgstr "0 gelen link"
+
+#: assets/js/overview.js:184
+msgid "0 outbound links"
+msgstr "0 giden link"
+
+#: assets/js/overview.js:185
+msgid "Weakly linked"
+msgstr "Zayıf linklenmiş"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:185
+#, js-format
+msgid "%s inbound link"
+msgid_plural "up to %s inbound links"
+msgstr[0] "%s gelen link"
+msgstr[1] "en fazla %s gelen link"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:186
+#, js-format
+msgid "%s unique URL"
+msgid_plural "%s unique URLs"
+msgstr[0] "%s benzersiz URL"
+msgstr[1] "%s benzersiz URL"
+
+#: assets/js/overview.js:187
+#: assets/js/reports.js:185
+msgid "Redirected links"
+msgstr "Yönlendirilen linkler"
+
+#: assets/js/overview.js:191
+msgid "External links are indexed but not checked. Enable external checking in Settings if you want Linkchecker to request linked websites and report broken ones."
+msgstr "Harici linkler dizine ekleniyor ama kontrol edilmiyor. Linkchecker'ın link verilen siteleri sorgulayıp kırık olanları raporlamasını istiyorsanız Ayarlar'dan harici kontrolü açın."
+
+#: assets/js/overview.js:191
+msgid "Open settings"
+msgstr "Ayarları aç"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:194
+#, js-format
+msgid "%s URL is waiting to be checked in the background."
+msgid_plural "%s URLs are waiting to be checked in the background."
+msgstr[0] "%s URL arka planda kontrol edilmeyi bekliyor."
+msgstr[1] "%s URL arka planda kontrol edilmeyi bekliyor."
+
+#: assets/js/reports.js:30
+msgid "No internal links yet"
+msgstr "Henüz iç link yok"
+
+#: assets/js/reports.js:30
+msgid "Anchor texts appear here once your content links to each other."
+msgstr "İçerikleriniz birbirine link verdiğinde bağlantı metinleri burada görünür."
+
+#: assets/js/reports.js:38
+msgid "Anchor text"
+msgstr "Bağlantı metni"
+
+#: assets/js/reports.js:41
+msgid "Generic"
+msgstr "Genel"
+
+#: assets/js/reports.js:45
+#: assets/js/reports.js:98
+msgid "Links"
+msgstr "Linkler"
+
+#: assets/js/reports.js:48
+msgid "Targets"
+msgstr "Hedefler"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/reports.js:59
+#, js-format
+msgid "%1$s%% of %2$s inbound links use “%3$s”"
+msgstr "%2$s gelen linkin %%%1$s kadarı “%3$s” metnini kullanıyor"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/reports.js:65
+#, js-format
+msgid "points to %s different pages"
+msgstr "%s farklı sayfaya gidiyor"
+
+#: assets/js/reports.js:71
+msgid "Anchor text distribution"
+msgstr "Bağlantı metni dağılımı"
+
+#: assets/js/reports.js:71
+msgid "The words people click on. Descriptive, varied anchors help readers and search engines understand the target."
+msgstr "Ziyaretçilerin tıkladığı kelimeler. Açıklayıcı ve çeşitli bağlantı metinleri okuyucuların ve arama motorlarının hedefi anlamasına yardım eder."
+
+#: assets/js/reports.js:73
+msgid "Over-optimised anchors"
+msgstr "Aşırı optimize bağlantı metinleri"
+
+#: assets/js/reports.js:73
+msgid "Pages whose inbound links almost all use the same exact text. Vary the wording."
+msgstr "Gelen linklerinin neredeyse tamamı aynı metni kullanan sayfalar. İfadeyi çeşitlendirin."
+
+#: assets/js/reports.js:73
+msgid "No over-optimised anchors found."
+msgstr "Aşırı optimize bağlantı metni bulunamadı."
+
+#: assets/js/reports.js:74
+msgid "Generic anchors"
+msgstr "Genel bağlantı metinleri"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/reports.js:74
+#, js-format
+msgid "%s link uses text like “click here” or “read more”."
+msgid_plural "%s links use text like “click here” or “read more”."
+msgstr[0] "%s link “buraya tıklayın” veya “devamını oku” gibi bir metin kullanıyor."
+msgstr[1] "%s link “buraya tıklayın” veya “devamını oku” gibi bir metin kullanıyor."
+
+#: assets/js/reports.js:76
+msgid "None — great."
+msgstr "Yok — harika."
+
+#: assets/js/reports.js:77
+msgid "Ambiguous anchors"
+msgstr "Belirsiz bağlantı metinleri"
+
+#: assets/js/reports.js:77
+msgid "The same text links to several different pages, which blurs what each page is about."
+msgstr "Aynı metin birkaç farklı sayfaya link veriyor; bu, her sayfanın neyle ilgili olduğunu bulanıklaştırır."
+
+#: assets/js/reports.js:77
+msgid "None found."
+msgstr "Bulunamadı."
+
+#: assets/js/reports.js:87
+msgid "No external links"
+msgstr "Harici link yok"
+
+#: assets/js/reports.js:87
+msgid "Your content does not link to other websites yet."
+msgstr "İçeriğiniz henüz başka sitelere link vermiyor."
+
+#: assets/js/reports.js:91
+msgid "Most linked external domains"
+msgstr "En çok link verilen harici alan adları"
+
+#: assets/js/reports.js:91
+msgid "Where your content sends visitors. Check that important outbound links are healthy and that paid links carry nofollow or sponsored."
+msgstr "İçeriğinizin ziyaretçileri nereye gönderdiği. Önemli giden linklerin sağlıklı olduğunu ve ücretli linklerde nofollow veya sponsored bulunduğunu kontrol edin."
+
+#: assets/js/reports.js:95
+msgid "Domain"
+msgstr "Alan adı"
+
+#: assets/js/reports.js:101
+msgid "Unique URLs"
+msgstr "Benzersiz URL"
+
+#: assets/js/reports.js:104
+msgid "Linking pages"
+msgstr "Link veren sayfa"
+
+#: assets/js/reports.js:107
+msgid "Nofollow"
+msgstr "Nofollow"
+
+#: assets/js/reports.js:122
+msgid "No links to redirects"
+msgstr "Yönlendirmeye giden link yok"
+
+#: assets/js/reports.js:122
+msgid "Every link points straight to its final address."
+msgstr "Her link doğrudan son adresine gidiyor."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/reports.js:125
+#, js-format
+msgid "Update all %s"
+msgstr "%s tanesini güncelle"
+
+#: assets/js/reports.js:126
+msgid "Update all redirected links?"
+msgstr "Yönlendirilen tüm linkler güncellensin mi?"
+
+#: assets/js/reports.js:126
+msgid "Every listed link is changed to its final URL. Revisions are saved and you can undo right after."
+msgstr "Listelenen her link son URL'siyle değiştirilir. Revizyonlar kaydedilir ve hemen ardından geri alabilirsiniz."
+
+#: assets/js/reports.js:126
+msgid "Update links"
+msgstr "Linkleri güncelle"
+
+#: assets/js/reports.js:142
+msgid "Links pointing to redirects"
+msgstr "Yönlendirmeye giden linkler"
+
+#: assets/js/reports.js:142
+msgid "Each redirect adds a round trip. Point these links straight to the final URL."
+msgstr "Her yönlendirme fazladan bir gidiş-dönüş demektir. Bu linkleri doğrudan son URL'ye yönlendirin."
+
+#: assets/js/reports.js:145
+msgid "Linked URL"
+msgstr "Link verilen URL"
+
+#: assets/js/reports.js:148
+msgid "Code"
+msgstr "Kod"
+
+#: assets/js/reports.js:155
+msgid "Update"
+msgstr "Güncelle"
+
+#: assets/js/reports.js:183
+msgid "Anchor texts"
+msgstr "Bağlantı metinleri"
+
+#: assets/js/reports.js:184
+msgid "External domains"
+msgstr "Harici alan adları"
+
+#: assets/js/reports.js:190
+msgid "Report"
+msgstr "Rapor"
+
+#: assets/js/suggestions.js:49
+msgid "Insert link"
+msgstr "Link ekle"
+
+#: assets/js/suggestions.js:66
+msgid "Link inserted"
+msgstr "Link eklendi"
+
+#: assets/js/suggestions.js:76
+msgid "Open in editor"
+msgstr "Düzenleyicide aç"
+
+#: assets/js/suggestions.js:79
+msgid "Shares categories or tags"
+msgstr "Ortak kategori veya etiket"
+
+#: assets/js/suggestions.js:81
+msgid "Relevance score"
+msgstr "İlgi puanı"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/suggestions.js:81
+#, js-format
+msgid "Score %s"
+msgstr "Puan %s"
+
+#: assets/js/suggestions.js:84
+msgid "Related by topic, but the exact phrase was not found. Add a sentence that mentions it manually."
+msgstr "Konu olarak ilgili, ancak ifadenin aynısı bulunamadı. Konudan bahseden bir cümleyi elle ekleyin."
+
+#: assets/js/suggestions.js:95
+msgid "Pick a page to strengthen"
+msgstr "Güçlendirilecek bir sayfa seçin"
+
+#: assets/js/suggestions.js:96
+msgid "Choose an orphan or weakly linked page on the left. Linkchecker finds sentences in your other content that already mention its topic, so you can link them with one click."
+msgstr "Soldan yetim veya zayıf linklenmiş bir sayfa seçin. Linkchecker diğer içeriklerinizde bu konudan zaten bahseden cümleleri bulur; tek tıkla link verebilirsiniz."
+
+#: assets/js/suggestions.js:117
+msgid "Map"
+msgstr "Harita"
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/suggestions.js:122
+#, js-format
+msgid "%1$s inbound · %2$s outbound internal · %3$s external · %4$s words"
+msgstr "%1$s gelen · %2$s giden iç · %3$s harici · %4$s kelime"
+
+#: assets/js/suggestions.js:125
+msgid "Link to this page from…"
+msgstr "Bu sayfaya şuradan link ver…"
+
+#: assets/js/suggestions.js:126
+msgid "Links to add on this page"
+msgstr "Bu sayfaya eklenecek linkler"
+
+#: assets/js/suggestions.js:130
+msgid "Suggestion direction"
+msgstr "Öneri yönü"
+
+#: assets/js/suggestions.js:134
+msgid "No suggestions right now"
+msgstr "Şu an öneri yok"
+
+#: assets/js/suggestions.js:135
+msgid "No other content mentions this topic yet. Consider writing about it in a related post, or link it from a hub page or menu."
+msgstr "Henüz başka hiçbir içerik bu konudan bahsetmiyor. İlgili bir yazıda bu konuya değinmeyi ya da bir merkez sayfadan veya menüden link vermeyi düşünün."
+
+#: assets/js/suggestions.js:135
+msgid "This page does not mention the topics of other pages that it is not linking already."
+msgstr "Bu sayfa, henüz link vermediği diğer sayfaların konularından bahsetmiyor."
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/suggestions.js:140
+#, js-format
+msgid "%s page mentions this topic without linking to it:"
+msgid_plural "%s pages mention this topic without linking to it:"
+msgstr[0] "%s sayfa bu konudan link vermeden bahsediyor:"
+msgstr[1] "%s sayfa bu konudan link vermeden bahsediyor:"
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/suggestions.js:141
+#, js-format
+msgid "%s phrase on this page can link to related content:"
+msgid_plural "%s phrases on this page can link to related content:"
+msgstr[0] "Bu sayfadaki %s ifade ilgili içeriğe link verebilir:"
+msgstr[1] "Bu sayfadaki %s ifade ilgili içeriğe link verebilir:"
+
+#: assets/js/suggestions.js:147
+msgid "Related by category or tag"
+msgstr "Kategori veya etikete göre ilgili"
+
+#: assets/js/suggestions.js:163
+msgid "Nothing here — nice work."
+msgstr "Burada bir şey yok — iyi iş."
+
+#: assets/js/suggestions.js:206
+msgid "Content group"
+msgstr "İçerik grubu"
+
+#: assets/js/suggestions.js:209
+msgid "Content needing links"
+msgstr "Link isteyen içerikler"
+
+#: assets/js/suggestions.js:210
+msgid "Needs links"
+msgstr "Link isteyenler"
+
+#: assets/js/suggestions.js:212
+msgid "Find any content…"
+msgstr "Herhangi bir içerik bul…"
+
+#: assets/js/admin.js:176
+msgid "Not checked: the address points to a local or private network."
+msgstr "Kontrol edilmedi: adres yerel veya özel bir ağı gösteriyor."

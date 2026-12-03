@@ -1,0 +1,1846 @@
+# Copyright (C) 2026 Doruva
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Doruva Linkchecker 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doruva-linkchecker\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T01:00:30+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: doruva-linkchecker\n"
+
+#. Plugin Name of the plugin
+#: doruva-linkchecker.php
+#: includes/class-admin.php:80
+#: includes/class-admin.php:269
+msgid "Doruva Linkchecker"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: doruva-linkchecker.php
+msgid "https://doruva.com/en/products/wordpress-plugins/doruva-linkchecker/"
+msgstr ""
+
+#. Description of the plugin
+#: doruva-linkchecker.php
+msgid "Internal linking health, an interactive link map of all your content, orphan page detection, link suggestions and a broken link checker."
+msgstr ""
+
+#. Author of the plugin
+#: doruva-linkchecker.php
+msgid "Doruva"
+msgstr ""
+
+#. Author URI of the plugin
+#: doruva-linkchecker.php
+msgid "https://doruva.com"
+msgstr ""
+
+#: includes/class-admin.php:54
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin.php:54
+msgid "Link health overview"
+msgstr ""
+
+#: includes/class-admin.php:55
+msgid "Link Map"
+msgstr ""
+
+#: includes/class-admin.php:55
+msgid "Link map"
+msgstr ""
+
+#: includes/class-admin.php:56
+#: assets/js/content.js:104
+msgid "Content"
+msgstr ""
+
+#: includes/class-admin.php:56
+msgid "Internal linking by content"
+msgstr ""
+
+#: includes/class-admin.php:57
+msgid "Broken Links"
+msgstr ""
+
+#: includes/class-admin.php:57
+#: includes/class-admin.php:524
+#: assets/js/map.js:923
+#: assets/js/overview.js:43
+#: assets/js/overview.js:186
+msgid "Broken links"
+msgstr ""
+
+#: includes/class-admin.php:58
+#: assets/js/content.js:61
+#: assets/js/map.js:867
+msgid "Suggestions"
+msgstr ""
+
+#: includes/class-admin.php:58
+msgid "Link suggestions"
+msgstr ""
+
+#: includes/class-admin.php:59
+msgid "Reports"
+msgstr ""
+
+#: includes/class-admin.php:60
+#: includes/class-admin.php:105
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:81
+#: assets/js/editor-sidebar.js:285
+#: assets/js/editor-sidebar.js:286
+msgid "Linkchecker"
+msgstr ""
+
+#: includes/class-admin.php:256
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-admin.php:275
+msgid "Linkchecker sections"
+msgstr ""
+
+#: includes/class-admin.php:286
+#: assets/js/admin.js:487
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-admin.php:287
+msgid "This screen requires JavaScript."
+msgstr ""
+
+#: includes/class-admin.php:308
+msgid "What to scan"
+msgstr ""
+
+#: includes/class-admin.php:309
+msgid "Choose which content is part of the link index and the link map. Changes start a fresh scan in the background."
+msgstr ""
+
+#: includes/class-admin.php:311
+msgid "Post types"
+msgstr ""
+
+#: includes/class-admin.php:319
+msgid "Post statuses"
+msgstr ""
+
+#: includes/class-admin.php:321
+msgid "Published"
+msgstr ""
+
+#: includes/class-admin.php:322
+msgid "Private"
+msgstr ""
+
+#: includes/class-admin.php:326
+msgid "Scan navigation menus"
+msgstr ""
+
+#: includes/class-admin.php:326
+msgid "Menu links are checked for errors. They do not count as inbound content links."
+msgstr ""
+
+#: includes/class-admin.php:327
+msgid "Scan widgets and block template parts"
+msgstr ""
+
+#: includes/class-admin.php:327
+msgid "Includes block, text and HTML widgets plus header/footer template parts."
+msgstr ""
+
+#: includes/class-admin.php:328
+msgid "Scan custom fields"
+msgstr ""
+
+#: includes/class-admin.php:328
+msgid "Scans the meta keys below and, when ACF is active, text, textarea, WYSIWYG and URL fields."
+msgstr ""
+
+#: includes/class-admin.php:329
+msgid "Custom field keys"
+msgstr ""
+
+#: includes/class-admin.php:329
+msgid "Comma separated, e.g. intro_text, sidebar_html"
+msgstr ""
+
+#: includes/class-admin.php:334
+msgid "Link checking"
+msgstr ""
+
+#: includes/class-admin.php:335
+msgid "Internal links are verified against your own content. External checking sends HEAD/GET requests to the linked websites, so it is off until you enable it."
+msgstr ""
+
+#: includes/class-admin.php:337
+msgid "Check external links"
+msgstr ""
+
+#: includes/class-admin.php:337
+msgid "Opt-in: your server will request each external URL with the user agent \"DoruvaLinkchecker\"."
+msgstr ""
+
+#: includes/class-admin.php:338
+msgid "Re-check healthy links every (hours)"
+msgstr ""
+
+#: includes/class-admin.php:339
+msgid "Re-check broken links every (hours)"
+msgstr ""
+
+#: includes/class-admin.php:340
+msgid "Request timeout (seconds)"
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Parallel requests"
+msgstr ""
+
+#: includes/class-admin.php:342
+msgid "Minimum delay per host (seconds)"
+msgstr ""
+
+#: includes/class-admin.php:347
+msgid "Exclusions and domains"
+msgstr ""
+
+#: includes/class-admin.php:349
+msgid "Excluded URL patterns"
+msgstr ""
+
+#: includes/class-admin.php:349
+msgid "One per line. Use * as a wildcard, e.g. *example.com/private/*"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Excluded content IDs"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Comma separated post IDs that are left out of the index and the map."
+msgstr ""
+
+#: includes/class-admin.php:351
+msgid "Additional internal domains"
+msgstr ""
+
+#: includes/class-admin.php:351
+msgid "Old domains or aliases whose links should be treated as internal, one per line."
+msgstr ""
+
+#: includes/class-admin.php:352
+msgid "Weakly linked threshold (inbound links)"
+msgstr ""
+
+#: includes/class-admin.php:357
+msgid "Notifications and display"
+msgstr ""
+
+#: includes/class-admin.php:359
+msgid "Email digest of new broken links"
+msgstr ""
+
+#: includes/class-admin.php:359
+msgid "Sent only when new problems were found."
+msgstr ""
+
+#: includes/class-admin.php:362
+msgid "Digest frequency"
+msgstr ""
+
+#: includes/class-admin.php:364
+msgid "Daily"
+msgstr ""
+
+#: includes/class-admin.php:365
+msgid "Weekly"
+msgstr ""
+
+#. translators: %s: admin email address
+#: includes/class-admin.php:370
+msgid "Send digest to"
+msgstr ""
+
+#. translators: %s: admin email address
+#: includes/class-admin.php:370
+#, php-format
+msgid "Leave empty to use %s."
+msgstr ""
+
+#: includes/class-admin.php:371
+msgid "Strike through broken links on the site"
+msgstr ""
+
+#: includes/class-admin.php:371
+msgid "Adds a class and a line-through style to broken links in post content for visitors."
+msgstr ""
+
+#: includes/class-admin.php:372
+msgid "Show broken link count in the admin bar"
+msgstr ""
+
+#: includes/class-admin.php:377
+msgid "Data"
+msgstr ""
+
+#: includes/class-admin.php:379
+msgid "Keep undo history for (days)"
+msgstr ""
+
+#: includes/class-admin.php:380
+msgid "Keep data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-admin.php:380
+msgid "When off, deleting the plugin removes its tables and settings."
+msgstr ""
+
+#: includes/class-admin.php:385
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin.php:480
+#: assets/js/editor-sidebar.js:222
+msgid "Link health"
+msgstr ""
+
+#: includes/class-admin.php:507
+msgid "No content has been scanned yet."
+msgstr ""
+
+#: includes/class-admin.php:507
+msgid "Start a scan"
+msgstr ""
+
+#: includes/class-admin.php:512
+#: assets/js/overview.js:60
+msgid "Link health score"
+msgstr ""
+
+#. translators: %s: number of content items
+#: includes/class-admin.php:516
+#, php-format
+msgid "%s content item analysed"
+msgid_plural "%s content items analysed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:522
+#: assets/js/overview.js:183
+msgid "Orphans"
+msgstr ""
+
+#: includes/class-admin.php:523
+#: assets/js/overview.js:41
+#: assets/js/overview.js:184
+msgid "Dead ends"
+msgstr ""
+
+#: includes/class-admin.php:526
+#: assets/js/overview.js:89
+msgid "Open link map"
+msgstr ""
+
+#: includes/class-admin.php:552
+msgid "You do not have permission to export."
+msgstr ""
+
+#: includes/class-cron.php:42
+msgid "Every 15 minutes (Doruva Linkchecker)"
+msgstr ""
+
+#: includes/class-link-editor.php:193
+msgid "The source or target content no longer exists or is not published."
+msgstr ""
+
+#: includes/class-link-editor.php:212
+msgid "The phrase could not be found anymore. The content may have changed; refresh the suggestions."
+msgstr ""
+
+#: includes/class-link-editor.php:244
+#: includes/class-link-editor.php:302
+msgid "You are not allowed to edit this content."
+msgstr ""
+
+#: includes/class-link-editor.php:248
+msgid "Nothing to change."
+msgstr ""
+
+#: includes/class-link-editor.php:294
+#: includes/class-link-editor.php:319
+msgid "Nothing to undo."
+msgstr ""
+
+#: includes/class-link-editor.php:299
+msgid "The content was edited after this change. Use the revisions screen to restore an earlier version."
+msgstr ""
+
+#: includes/class-link-editor.php:361
+msgid "Link not found."
+msgstr ""
+
+#. translators: %d: number of broken links
+#: includes/class-notifications.php:73
+#: assets/js/editor-sidebar.js:271
+#, php-format,js-format
+msgid "%d broken link"
+msgid_plural "%d broken links"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: site name
+#: includes/class-notifications.php:107
+#, php-format
+msgid "[%s] Link report: broken links found"
+msgstr ""
+
+#. translators: 1: new broken links, 2: total broken links
+#: includes/class-notifications.php:109
+#, php-format
+msgid "New broken links: %1$d. Total links with problems: %2$d."
+msgstr ""
+
+#: includes/class-repository.php:83
+#: includes/class-repository.php:776
+msgid "(no title)"
+msgstr ""
+
+#. translators: %s: template part title
+#: includes/class-repository.php:756
+#, php-format
+msgid "Template: %s"
+msgstr ""
+
+#. translators: %s: menu name
+#: includes/class-repository.php:763
+#, php-format
+msgid "Menu: %s"
+msgstr ""
+
+#. translators: %s: widget ID
+#: includes/class-repository.php:768
+#, php-format
+msgid "Widget: %s"
+msgstr ""
+
+#: includes/class-rest.php:296
+msgid "Content not found."
+msgstr ""
+
+#: includes/class-rest.php:378
+msgid "Missing phrase."
+msgstr ""
+
+#: includes/class-rest.php:446
+msgid "No links selected."
+msgstr ""
+
+#: includes/class-rest.php:486
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: includes/class-rest.php:497
+msgid "Unknown action."
+msgstr ""
+
+#: assets/js/admin.js:126
+#: assets/js/broken.js:312
+msgid "never"
+msgstr ""
+
+#: assets/js/admin.js:131
+msgid "just now"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:134
+#, js-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:137
+#, js-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:139
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/admin.js:143
+#: assets/js/editor-sidebar.js:27
+msgid "Orphan"
+msgstr ""
+
+#: assets/js/admin.js:144
+#: assets/js/editor-sidebar.js:28
+msgid "Dead end"
+msgstr ""
+
+#: assets/js/admin.js:145
+#: assets/js/editor-sidebar.js:29
+msgid "Weak"
+msgstr ""
+
+#: assets/js/admin.js:146
+#: assets/js/editor-sidebar.js:30
+msgid "Healthy"
+msgstr ""
+
+#: assets/js/admin.js:149
+msgid "No other content links here."
+msgstr ""
+
+#: assets/js/admin.js:150
+msgid "Does not link to any other content."
+msgstr ""
+
+#: assets/js/admin.js:151
+msgid "Only a few internal links point here."
+msgstr ""
+
+#: assets/js/admin.js:152
+msgid "Linked from and linking to other content."
+msgstr ""
+
+#: assets/js/admin.js:155
+msgid "OK"
+msgstr ""
+
+#: assets/js/admin.js:156
+msgid "Redirect"
+msgstr ""
+
+#: assets/js/admin.js:157
+#: assets/js/content.js:117
+#: assets/js/editor-sidebar.js:229
+#: assets/js/map.js:847
+#: assets/js/reports.js:110
+msgid "Broken"
+msgstr ""
+
+#: assets/js/admin.js:158
+msgid "Timeout"
+msgstr ""
+
+#: assets/js/admin.js:159
+msgid "DNS error"
+msgstr ""
+
+#: assets/js/admin.js:160
+msgid "SSL error"
+msgstr ""
+
+#: assets/js/admin.js:161
+#: assets/js/broken.js:227
+msgid "Not checked"
+msgstr ""
+
+#: assets/js/admin.js:162
+msgid "Excluded"
+msgstr ""
+
+#: assets/js/admin.js:167
+msgid "The linked content was deleted."
+msgstr ""
+
+#: assets/js/admin.js:168
+msgid "The linked content is in the trash."
+msgstr ""
+
+#: assets/js/admin.js:169
+msgid "The linked content is not published (draft)."
+msgstr ""
+
+#: assets/js/admin.js:170
+msgid "The linked content is scheduled and not live yet."
+msgstr ""
+
+#: assets/js/admin.js:171
+msgid "The linked content is private."
+msgstr ""
+
+#: assets/js/admin.js:172
+msgid "The linked content is not published."
+msgstr ""
+
+#: assets/js/admin.js:173
+msgid "The file does not exist in the uploads folder."
+msgstr ""
+
+#: assets/js/admin.js:174
+msgid "The category or tag does not exist."
+msgstr ""
+
+#: assets/js/admin.js:175
+msgid "Excluded by your settings."
+msgstr ""
+
+#: assets/js/admin.js:176
+msgid "Not checked: the address points to a local or private network."
+msgstr ""
+
+#: assets/js/admin.js:177
+msgid "The server did not respond."
+msgstr ""
+
+#: assets/js/admin.js:183
+msgid "The domain name could not be resolved."
+msgstr ""
+
+#: assets/js/admin.js:186
+msgid "The server took too long to respond."
+msgstr ""
+
+#: assets/js/admin.js:189
+msgid "The SSL certificate could not be verified."
+msgstr ""
+
+#: assets/js/admin.js:192
+msgid "Page not found (404)."
+msgstr ""
+
+#: assets/js/admin.js:195
+msgid "Page permanently removed (410)."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:198
+#, js-format
+msgid "Server error (%d)."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:201
+#, js-format
+msgid "Request refused (%d)."
+msgstr ""
+
+#: assets/js/admin.js:238
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: assets/js/admin.js:279
+#: assets/js/editor-sidebar.js:259
+msgid "Undo"
+msgstr ""
+
+#: assets/js/admin.js:285
+#: assets/js/editor-sidebar.js:212
+msgid "Change undone."
+msgstr ""
+
+#: assets/js/admin.js:353
+msgid "Close"
+msgstr ""
+
+#: assets/js/admin.js:379
+#: assets/js/broken.js:120
+msgid "Cancel"
+msgstr ""
+
+#: assets/js/admin.js:383
+msgid "Continue"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:506
+#, js-format
+msgid "Link health score %s out of 100"
+msgstr ""
+
+#: assets/js/admin.js:547
+msgid "Select all"
+msgstr ""
+
+#: assets/js/admin.js:594
+msgid "Select row"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/admin.js:625
+#, js-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/admin.js:626
+msgid "Previous"
+msgstr ""
+
+#: assets/js/admin.js:629
+msgid "Next"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/admin.js:634
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/admin.js:689
+#, js-format
+msgid "Scanning content… %1$s of %2$s (%3$s%%)"
+msgstr ""
+
+#: assets/js/admin.js:690
+msgid "Scan progress"
+msgstr ""
+
+#: assets/js/admin.js:691
+msgid "Pause"
+msgstr ""
+
+#: assets/js/admin.js:712
+msgid "Scan paused. It will continue in the background later or when you start it again."
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/admin.js:734
+#, js-format
+msgid "Scan complete: %1$s items, %2$s links."
+msgstr ""
+
+#: assets/js/admin.js:759
+msgid "Rescan"
+msgstr ""
+
+#: assets/js/admin.js:767
+msgid "Rebuild the link index from all content"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:51
+#, js-format
+msgid "%s link re-checked."
+msgid_plural "%s links re-checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/broken.js:54
+msgid "Marked as not broken."
+msgstr ""
+
+#: assets/js/broken.js:57
+msgid "Link restored to the list."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:60
+#, js-format
+msgid "Removed %s link (text kept)."
+msgid_plural "Removed %s links (text kept)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:63
+#, js-format
+msgid "Added nofollow to %s link."
+msgid_plural "Added nofollow to %s links."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:66
+#: assets/js/reports.js:134
+#: assets/js/reports.js:158
+#, js-format
+msgid "Updated %s link."
+msgid_plural "Updated %s links."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:69
+#, js-format
+msgid "%s occurrence was skipped (button, menu item or no permission)."
+msgid_plural "%s occurrences were skipped (buttons, menu items or no permission)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/broken.js:85
+msgid "Search your content…"
+msgstr ""
+
+#: assets/js/broken.js:85
+msgid "Search your content"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:109
+#, js-format
+msgid "The new URL replaces this link in %s place. A revision is saved for every changed post."
+msgid_plural "The new URL replaces this link in %s places. A revision is saved for every changed post."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/broken.js:110
+msgid "Current URL"
+msgstr ""
+
+#: assets/js/broken.js:112
+msgid "New URL"
+msgstr ""
+
+#: assets/js/broken.js:117
+msgid "Edit link URL everywhere"
+msgstr ""
+
+#: assets/js/broken.js:121
+msgid "Replace URL"
+msgstr ""
+
+#: assets/js/broken.js:135
+msgid "Remove links?"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:136
+#, js-format
+msgid "The link will be removed from %s place but its text stays in the content. You can undo this right after."
+msgid_plural "The links will be removed from %s places but their text stays in the content. You can undo this right after."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/broken.js:137
+#: assets/js/broken.js:158
+#: assets/js/broken.js:259
+msgid "Unlink"
+msgstr ""
+
+#: assets/js/broken.js:150
+msgid "Edit URL"
+msgstr ""
+
+#: assets/js/broken.js:154
+#: assets/js/overview.js:187
+msgid "Update to final URL"
+msgstr ""
+
+#: assets/js/broken.js:161
+#: assets/js/broken.js:250
+msgid "Recheck"
+msgstr ""
+
+#: assets/js/broken.js:165
+msgid "Restore"
+msgstr ""
+
+#: assets/js/broken.js:169
+#: assets/js/broken.js:181
+msgid "Not broken"
+msgstr ""
+
+#: assets/js/broken.js:174
+#: assets/js/broken.js:256
+msgid "Add nofollow"
+msgstr ""
+
+#: assets/js/broken.js:183
+#: assets/js/overview.js:99
+msgid "Internal"
+msgstr ""
+
+#: assets/js/broken.js:183
+#: assets/js/content.js:114
+#: assets/js/editor-sidebar.js:228
+#: assets/js/overview.js:100
+msgid "External"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:201
+#, js-format
+msgid "+ %s more"
+msgstr ""
+
+#: assets/js/broken.js:208
+msgid "Point the link to the final URL to save a redirect hop."
+msgstr ""
+
+#: assets/js/broken.js:210
+msgid "Use this"
+msgstr ""
+
+#: assets/js/broken.js:214
+msgid "Did you mean"
+msgstr ""
+
+#: assets/js/broken.js:225
+msgid "Problems"
+msgstr ""
+
+#: assets/js/broken.js:226
+msgid "Redirects"
+msgstr ""
+
+#: assets/js/broken.js:228
+msgid "Marked OK"
+msgstr ""
+
+#: assets/js/broken.js:229
+msgid "All links"
+msgstr ""
+
+#: assets/js/broken.js:236
+msgid "Link view"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/broken.js:248
+#, js-format
+msgid "%s selected"
+msgid_plural "%s selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/broken.js:253
+msgid "Mark not broken"
+msgstr ""
+
+#: assets/js/broken.js:262
+msgid "Clear selection"
+msgstr ""
+
+#: assets/js/broken.js:289
+msgid "No broken links"
+msgstr ""
+
+#: assets/js/broken.js:289
+msgid "Nothing to show"
+msgstr ""
+
+#: assets/js/broken.js:290
+msgid "Every checked link works. Linkchecker keeps watching in the background."
+msgstr ""
+
+#: assets/js/broken.js:290
+msgid "There are no links in this view."
+msgstr ""
+
+#: assets/js/broken.js:308
+msgid "Link"
+msgstr ""
+
+#: assets/js/broken.js:309
+#: assets/js/reports.js:151
+msgid "Found in"
+msgstr ""
+
+#: assets/js/broken.js:310
+msgid "Suggested fix"
+msgstr ""
+
+#: assets/js/broken.js:311
+msgid "Checked"
+msgstr ""
+
+#: assets/js/broken.js:327
+msgid "Check now"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/broken.js:331
+#, js-format
+msgid "Checked %1$s URLs, %2$s waiting."
+msgstr ""
+
+#: assets/js/broken.js:339
+#: assets/js/content.js:141
+#: assets/js/reports.js:16
+msgid "Export CSV"
+msgstr ""
+
+#: assets/js/broken.js:344
+msgid "Only internal links are being checked. External checking is off because it sends requests to other websites — turn it on in Settings when you are ready."
+msgstr ""
+
+#: assets/js/broken.js:344
+msgid "Enable external checking"
+msgstr ""
+
+#: assets/js/broken.js:351
+msgid "Search URL or anchor…"
+msgstr ""
+
+#: assets/js/broken.js:357
+msgid "Internal & external"
+msgstr ""
+
+#: assets/js/broken.js:358
+msgid "Internal only"
+msgstr ""
+
+#: assets/js/broken.js:359
+msgid "External only"
+msgstr ""
+
+#: assets/js/broken.js:364
+msgid "Link scope"
+msgstr ""
+
+#: assets/js/broken.js:367
+msgid "Showing one post — clear"
+msgstr ""
+
+#: assets/js/content.js:40
+msgid "All"
+msgstr ""
+
+#: assets/js/content.js:50
+msgid "Filter by status"
+msgstr ""
+
+#: assets/js/content.js:62
+msgid "Show on map"
+msgstr ""
+
+#: assets/js/content.js:63
+#: assets/js/map.js:865
+#: assets/js/suggestions.js:118
+msgid "Edit"
+msgstr ""
+
+#: assets/js/content.js:64
+#: assets/js/map.js:866
+#: assets/js/suggestions.js:119
+msgid "View"
+msgstr ""
+
+#: assets/js/content.js:87
+msgid "No orphans found"
+msgstr ""
+
+#: assets/js/content.js:87
+msgid "Nothing matches these filters"
+msgstr ""
+
+#: assets/js/content.js:88
+msgid "Try a different search or clear the filters."
+msgstr ""
+
+#: assets/js/content.js:88
+msgid "Great — there is nothing to fix in this group."
+msgstr ""
+
+#: assets/js/content.js:105
+msgid "Status"
+msgstr ""
+
+#: assets/js/content.js:108
+#: assets/js/editor-sidebar.js:226
+#: assets/js/map.js:845
+msgid "Inbound"
+msgstr ""
+
+#: assets/js/content.js:111
+#: assets/js/editor-sidebar.js:227
+#: assets/js/map.js:846
+msgid "Outbound"
+msgstr ""
+
+#: assets/js/content.js:120
+#: assets/js/map.js:848
+msgid "Words"
+msgstr ""
+
+#: assets/js/content.js:123
+msgid "Modified"
+msgstr ""
+
+#: assets/js/content.js:146
+msgid "All content types"
+msgstr ""
+
+#: assets/js/content.js:150
+#: assets/js/map.js:1184
+msgid "All categories"
+msgstr ""
+
+#: assets/js/content.js:157
+msgid "Search titles…"
+msgstr ""
+
+#: assets/js/content.js:166
+#: assets/js/map.js:1182
+msgid "Content type"
+msgstr ""
+
+#: assets/js/content.js:171
+#: assets/js/map.js:1192
+msgid "Category"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:155
+msgid "Could not load link data."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:189
+msgid "Link added. Save the post to keep it."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:191
+msgid "The phrase was not found in an editable paragraph. It may be inside a heading or another link."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/editor-sidebar.js:200
+#, js-format
+msgid "Link added in “%s”."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:223
+msgid "This content is not part of the link index yet (it may be unpublished or excluded). Publish it to see its links."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:231
+msgid "Counts reflect the last saved version."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:233
+msgid "Refresh"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:234
+msgid "Open on link map"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/editor-sidebar.js:238
+#, js-format
+msgid "Links to add here (%d)"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:244
+msgid "Added"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:246
+msgid "Add link"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:248
+msgid "No phrases in this content match other pages yet."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/editor-sidebar.js:251
+#, js-format
+msgid "Could link here (%d)"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:261
+msgid "Insert link in that post"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:263
+msgid "No other content mentions this topic without linking to it."
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/map.js:647
+#, js-format
+msgid "%1$s in · %2$s out"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:647
+#, js-format
+msgid "%s broken"
+msgid_plural "%s broken"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/map.js:836
+msgid "Content details"
+msgstr ""
+
+#: assets/js/map.js:840
+msgid "Close panel"
+msgstr ""
+
+#: assets/js/map.js:857
+msgid "Synthetic node — no details available."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:913
+#, js-format
+msgid "Linked from (%s)"
+msgstr ""
+
+#: assets/js/map.js:914
+msgid "No content links here yet."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:915
+#, js-format
+msgid "Links to (%s)"
+msgstr ""
+
+#: assets/js/map.js:916
+msgid "This page does not link to other content."
+msgstr ""
+
+#: assets/js/map.js:923
+#: assets/js/overview.js:151
+msgid "Fix"
+msgstr ""
+
+#: assets/js/map.js:926
+msgid "Could link here"
+msgstr ""
+
+#: assets/js/map.js:934
+msgid "No matching sentences found in other content."
+msgstr ""
+
+#: assets/js/map.js:940
+msgid "Insert"
+msgstr ""
+
+#: assets/js/map.js:943
+msgid "Linked"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/map.js:945
+#: assets/js/suggestions.js:67
+#, js-format
+msgid "Linked “%1$s” in “%2$s”."
+msgstr ""
+
+#: assets/js/map.js:969
+msgid "Find suggestions"
+msgstr ""
+
+#: assets/js/map.js:1050
+msgid "Other / none"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/map.js:1053
+#, js-format
+msgid "%1$s pages · %2$s links · node size = inbound links · arrows show link direction"
+msgstr ""
+
+#: assets/js/map.js:1079
+msgid "Find a page…"
+msgstr ""
+
+#: assets/js/map.js:1079
+msgid "Find a page on the map"
+msgstr ""
+
+#: assets/js/map.js:1162
+msgid "PNG exported."
+msgstr ""
+
+#: assets/js/map.js:1167
+msgid "Interactive map of internal links. Use the search box to find a page; plus and minus keys zoom, arrow keys pan, 0 fits the map."
+msgstr ""
+
+#: assets/js/map.js:1172
+msgid "All types"
+msgstr ""
+
+#: assets/js/map.js:1195
+msgid "All content"
+msgstr ""
+
+#: assets/js/map.js:1196
+msgid "Needs links only"
+msgstr ""
+
+#: assets/js/map.js:1197
+msgid "Orphans only"
+msgstr ""
+
+#: assets/js/map.js:1202
+msgid "Show"
+msgstr ""
+
+#: assets/js/map.js:1205
+msgid "Color: link status"
+msgstr ""
+
+#: assets/js/map.js:1206
+msgid "Color: content type"
+msgstr ""
+
+#: assets/js/map.js:1207
+msgid "Color: category"
+msgstr ""
+
+#: assets/js/map.js:1212
+msgid "Color nodes by"
+msgstr ""
+
+#: assets/js/map.js:1218
+msgid "Cluster"
+msgstr ""
+
+#: assets/js/map.js:1223
+msgid "Group nodes by category"
+msgstr ""
+
+#: assets/js/map.js:1224
+msgid "Freeze"
+msgstr ""
+
+#: assets/js/map.js:1234
+msgid "Freeze or resume the physics simulation"
+msgstr ""
+
+#: assets/js/map.js:1235
+msgid "Labels"
+msgstr ""
+
+#: assets/js/map.js:1242
+msgid "Switch dark / light canvas"
+msgstr ""
+
+#: assets/js/map.js:1249
+msgid "Export PNG"
+msgstr ""
+
+#: assets/js/map.js:1250
+msgid "Full screen"
+msgstr ""
+
+#: assets/js/map.js:1258
+msgid "Zoom in"
+msgstr ""
+
+#: assets/js/map.js:1261
+msgid "Zoom out"
+msgstr ""
+
+#: assets/js/map.js:1264
+msgid "Fit to screen"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/map.js:1270
+#, js-format
+msgid "Performance preview with %s synthetic pages — not your content"
+msgstr ""
+
+#: assets/js/map.js:1294
+msgid "Table view"
+msgstr ""
+
+#: assets/js/map.js:1295
+msgid "Building the link map…"
+msgstr ""
+
+#: assets/js/map.js:1301
+msgid "The map is empty"
+msgstr ""
+
+#: assets/js/map.js:1301
+msgid "Run a scan first. The map shows every published page as a dot and every internal link as a line."
+msgstr ""
+
+#: assets/js/map.js:1301
+#: assets/js/overview.js:169
+msgid "Scan my content"
+msgstr ""
+
+#: assets/js/overview.js:14
+msgid "Not enough data yet"
+msgstr ""
+
+#: assets/js/overview.js:17
+msgid "Excellent internal linking"
+msgstr ""
+
+#: assets/js/overview.js:20
+msgid "Good, with room to improve"
+msgstr ""
+
+#: assets/js/overview.js:23
+msgid "Needs attention"
+msgstr ""
+
+#: assets/js/overview.js:25
+msgid "Poorly connected site"
+msgstr ""
+
+#: assets/js/overview.js:40
+msgid "Orphan content"
+msgstr ""
+
+#: assets/js/overview.js:42
+msgid "Weakly linked content"
+msgstr ""
+
+#: assets/js/overview.js:44
+msgid "Low link density"
+msgstr ""
+
+#: assets/js/overview.js:50
+msgid "How is this calculated?"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/overview.js:62
+#, js-format
+msgid "Based on %1$s content items and %2$s internal connections."
+msgstr ""
+
+#: assets/js/overview.js:75
+#: assets/js/overview.js:88
+msgid "Content by linking status"
+msgstr ""
+
+#: assets/js/overview.js:88
+msgid "Every page should be reachable from other pages and lead somewhere."
+msgstr ""
+
+#: assets/js/overview.js:101
+msgid "Files & media"
+msgstr ""
+
+#: assets/js/overview.js:102
+msgid "Same-page anchors"
+msgstr ""
+
+#: assets/js/overview.js:108
+#: assets/js/overview.js:118
+msgid "Links by type"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:118
+#, js-format
+msgid "%s links found in content, menus and widgets."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:132
+#: assets/js/suggestions.js:180
+#, js-format
+msgid "%s inbound"
+msgid_plural "%s inbound"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/overview.js:137
+msgid "Most linked content"
+msgstr ""
+
+#: assets/js/overview.js:138
+msgid "No internal links between your content yet."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:149
+#, js-format
+msgid "%s word"
+msgid_plural "%s words"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/overview.js:156
+msgid "Orphans to pull in"
+msgstr ""
+
+#: assets/js/overview.js:156
+msgid "Nothing links to these pages, so visitors and search engines rarely find them."
+msgstr ""
+
+#: assets/js/overview.js:157
+msgid "View all"
+msgstr ""
+
+#: assets/js/overview.js:159
+msgid "No orphans"
+msgstr ""
+
+#: assets/js/overview.js:159
+msgid "Every piece of content has at least one internal link pointing to it."
+msgstr ""
+
+#: assets/js/overview.js:174
+msgid "Building your link index…"
+msgstr ""
+
+#: assets/js/overview.js:174
+msgid "Let’s map your internal links"
+msgstr ""
+
+#: assets/js/overview.js:175
+msgid "Linkchecker reads every published post and page, finds all links and builds a map of how your content is connected. This runs in small batches and you can leave the page at any time."
+msgstr ""
+
+#: assets/js/overview.js:182
+msgid "Content analysed"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/overview.js:182
+#, js-format
+msgid "Avg. %1$s in · %2$s out"
+msgstr ""
+
+#: assets/js/overview.js:183
+msgid "0 inbound links"
+msgstr ""
+
+#: assets/js/overview.js:184
+msgid "0 outbound links"
+msgstr ""
+
+#: assets/js/overview.js:185
+msgid "Weakly linked"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:185
+#, js-format
+msgid "%s inbound link"
+msgid_plural "up to %s inbound links"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:186
+#, js-format
+msgid "%s unique URL"
+msgid_plural "%s unique URLs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/overview.js:187
+#: assets/js/reports.js:185
+msgid "Redirected links"
+msgstr ""
+
+#: assets/js/overview.js:191
+msgid "External links are indexed but not checked. Enable external checking in Settings if you want Linkchecker to request linked websites and report broken ones."
+msgstr ""
+
+#: assets/js/overview.js:191
+msgid "Open settings"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/overview.js:194
+#, js-format
+msgid "%s URL is waiting to be checked in the background."
+msgid_plural "%s URLs are waiting to be checked in the background."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/reports.js:30
+msgid "No internal links yet"
+msgstr ""
+
+#: assets/js/reports.js:30
+msgid "Anchor texts appear here once your content links to each other."
+msgstr ""
+
+#: assets/js/reports.js:38
+msgid "Anchor text"
+msgstr ""
+
+#: assets/js/reports.js:41
+msgid "Generic"
+msgstr ""
+
+#: assets/js/reports.js:45
+#: assets/js/reports.js:98
+msgid "Links"
+msgstr ""
+
+#: assets/js/reports.js:48
+msgid "Targets"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/reports.js:59
+#, js-format
+msgid "%1$s%% of %2$s inbound links use “%3$s”"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/reports.js:65
+#, js-format
+msgid "points to %s different pages"
+msgstr ""
+
+#: assets/js/reports.js:71
+msgid "Anchor text distribution"
+msgstr ""
+
+#: assets/js/reports.js:71
+msgid "The words people click on. Descriptive, varied anchors help readers and search engines understand the target."
+msgstr ""
+
+#: assets/js/reports.js:73
+msgid "Over-optimised anchors"
+msgstr ""
+
+#: assets/js/reports.js:73
+msgid "Pages whose inbound links almost all use the same exact text. Vary the wording."
+msgstr ""
+
+#: assets/js/reports.js:73
+msgid "No over-optimised anchors found."
+msgstr ""
+
+#: assets/js/reports.js:74
+msgid "Generic anchors"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/reports.js:74
+#, js-format
+msgid "%s link uses text like “click here” or “read more”."
+msgid_plural "%s links use text like “click here” or “read more”."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/reports.js:76
+msgid "None — great."
+msgstr ""
+
+#: assets/js/reports.js:77
+msgid "Ambiguous anchors"
+msgstr ""
+
+#: assets/js/reports.js:77
+msgid "The same text links to several different pages, which blurs what each page is about."
+msgstr ""
+
+#: assets/js/reports.js:77
+msgid "None found."
+msgstr ""
+
+#: assets/js/reports.js:87
+msgid "No external links"
+msgstr ""
+
+#: assets/js/reports.js:87
+msgid "Your content does not link to other websites yet."
+msgstr ""
+
+#: assets/js/reports.js:91
+msgid "Most linked external domains"
+msgstr ""
+
+#: assets/js/reports.js:91
+msgid "Where your content sends visitors. Check that important outbound links are healthy and that paid links carry nofollow or sponsored."
+msgstr ""
+
+#: assets/js/reports.js:95
+msgid "Domain"
+msgstr ""
+
+#: assets/js/reports.js:101
+msgid "Unique URLs"
+msgstr ""
+
+#: assets/js/reports.js:104
+msgid "Linking pages"
+msgstr ""
+
+#: assets/js/reports.js:107
+msgid "Nofollow"
+msgstr ""
+
+#: assets/js/reports.js:122
+msgid "No links to redirects"
+msgstr ""
+
+#: assets/js/reports.js:122
+msgid "Every link points straight to its final address."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/reports.js:125
+#, js-format
+msgid "Update all %s"
+msgstr ""
+
+#: assets/js/reports.js:126
+msgid "Update all redirected links?"
+msgstr ""
+
+#: assets/js/reports.js:126
+msgid "Every listed link is changed to its final URL. Revisions are saved and you can undo right after."
+msgstr ""
+
+#: assets/js/reports.js:126
+msgid "Update links"
+msgstr ""
+
+#: assets/js/reports.js:142
+msgid "Links pointing to redirects"
+msgstr ""
+
+#: assets/js/reports.js:142
+msgid "Each redirect adds a round trip. Point these links straight to the final URL."
+msgstr ""
+
+#: assets/js/reports.js:145
+msgid "Linked URL"
+msgstr ""
+
+#: assets/js/reports.js:148
+msgid "Code"
+msgstr ""
+
+#: assets/js/reports.js:155
+msgid "Update"
+msgstr ""
+
+#: assets/js/reports.js:183
+msgid "Anchor texts"
+msgstr ""
+
+#: assets/js/reports.js:184
+msgid "External domains"
+msgstr ""
+
+#: assets/js/reports.js:190
+msgid "Report"
+msgstr ""
+
+#: assets/js/suggestions.js:49
+msgid "Insert link"
+msgstr ""
+
+#: assets/js/suggestions.js:66
+msgid "Link inserted"
+msgstr ""
+
+#: assets/js/suggestions.js:76
+msgid "Open in editor"
+msgstr ""
+
+#: assets/js/suggestions.js:79
+msgid "Shares categories or tags"
+msgstr ""
+
+#: assets/js/suggestions.js:81
+msgid "Relevance score"
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/suggestions.js:81
+#, js-format
+msgid "Score %s"
+msgstr ""
+
+#: assets/js/suggestions.js:84
+msgid "Related by topic, but the exact phrase was not found. Add a sentence that mentions it manually."
+msgstr ""
+
+#: assets/js/suggestions.js:95
+msgid "Pick a page to strengthen"
+msgstr ""
+
+#: assets/js/suggestions.js:96
+msgid "Choose an orphan or weakly linked page on the left. Linkchecker finds sentences in your other content that already mention its topic, so you can link them with one click."
+msgstr ""
+
+#: assets/js/suggestions.js:117
+msgid "Map"
+msgstr ""
+
+#. translators: numbered placeholders are counts, titles or URLs in the order shown.
+#: assets/js/suggestions.js:122
+#, js-format
+msgid "%1$s inbound · %2$s outbound internal · %3$s external · %4$s words"
+msgstr ""
+
+#: assets/js/suggestions.js:125
+msgid "Link to this page from…"
+msgstr ""
+
+#: assets/js/suggestions.js:126
+msgid "Links to add on this page"
+msgstr ""
+
+#: assets/js/suggestions.js:130
+msgid "Suggestion direction"
+msgstr ""
+
+#: assets/js/suggestions.js:134
+msgid "No suggestions right now"
+msgstr ""
+
+#: assets/js/suggestions.js:135
+msgid "No other content mentions this topic yet. Consider writing about it in a related post, or link it from a hub page or menu."
+msgstr ""
+
+#: assets/js/suggestions.js:135
+msgid "This page does not mention the topics of other pages that it is not linking already."
+msgstr ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/suggestions.js:140
+#, js-format
+msgid "%s page mentions this topic without linking to it:"
+msgid_plural "%s pages mention this topic without linking to it:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number, title or URL shown in the message.
+#: assets/js/suggestions.js:141
+#, js-format
+msgid "%s phrase on this page can link to related content:"
+msgid_plural "%s phrases on this page can link to related content:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/suggestions.js:147
+msgid "Related by category or tag"
+msgstr ""
+
+#: assets/js/suggestions.js:163
+msgid "Nothing here — nice work."
+msgstr ""
+
+#: assets/js/suggestions.js:206
+msgid "Content group"
+msgstr ""
+
+#: assets/js/suggestions.js:209
+msgid "Content needing links"
+msgstr ""
+
+#: assets/js/suggestions.js:210
+msgid "Needs links"
+msgstr ""
+
+#: assets/js/suggestions.js:212
+msgid "Find any content…"
+msgstr ""
